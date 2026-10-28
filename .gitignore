@@ -3,3 +3,4 @@
 .ipynb_checkpoints/
 .venv/
 04_Validation_Vault/
+.env
