@@ -1,0 +1,520 @@
+result_id,source_dataset,record_id,employee_id,period,anomaly_score,flagged,reason_code,reason_text,money_at_risk,model_version,scored_at
+AN-0001,payroll_monthly_features,PI-003304,EMP-0304,2025-12-01,0.857,Y,GROSS_ABOVE_NORM,Gross is 14.3x the monthly fixed pay,2541276.45,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0002,payroll_monthly_features,PI-002595,EMP-0453,2025-10-01,0.808,Y,GROSS_ABOVE_NORM,Gross is 10.4x the monthly fixed pay,2181879.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0003,payroll_monthly_features,PI-002124,EMP-0331,2025-09-01,0.74,Y,GROSS_ABOVE_NORM,Gross is 10.0x the monthly fixed pay,1598202.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0004,payroll_monthly_features,PI-003441,EMP-0533,2025-12-01,0.855,Y,GROSS_ABOVE_NORM,Gross is 10.0x the monthly fixed pay,1489401.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0005,payroll_monthly_features,PI-007199,EMP-0590,2026-09-01,0.726,Y,GROSS_ABOVE_NORM,Gross is 10.0x the monthly fixed pay,1157625.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0006,payroll_monthly_features,PI-006419,EMP-0669,2026-07-01,0.806,Y,GROSS_ABOVE_NORM,Gross is 10.0x the monthly fixed pay,1097901.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0007,payroll_monthly_features,PI-003796,EMP-0459,2026-01-01,0.729,Y,GROSS_ABOVE_NORM,Gross is 10.0x the monthly fixed pay,953163.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0008,payroll_monthly_features,PI-006595,EMP-0283,2026-08-01,0.681,Y,GROSS_ABOVE_NORM,Gross is 10.0x the monthly fixed pay,886977.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0009,payroll_monthly_features,PI-006837,EMP-0666,2026-08-01,0.676,Y,GROSS_ABOVE_NORM,Gross is 10.0x the monthly fixed pay,780597.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0010,payroll_monthly_features,PI-004312,EMP-0613,2026-02-01,0.578,Y,GROSS_ABOVE_NORM,Gross is 9.6x the monthly fixed pay,562909.5,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0011,payroll_monthly_features,PI-001058,EMP-0507,2025-06-01,0.419,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 3.3x the usual for this role,478949.9,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0012,payroll_monthly_features,PI-005846,EMP-0458,2026-06-01,0.66,Y,GROSS_ABOVE_NORM,Gross is 10.0x the monthly fixed pay,460620.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0013,payroll_monthly_features,PI-001855,EMP-0526,2025-08-01,0.646,Y,GROSS_ABOVE_NORM,Gross is 4.2x the monthly fixed pay,430940.6,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0014,payroll_monthly_features,PI-006297,EMP-0515,2026-07-01,0.406,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 3.4x the usual for this role,364152.9,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0015,payroll_monthly_features,PI-005484,EMP-0543,2026-05-01,0.7,Y,GROSS_ABOVE_NORM,Gross is 10.5x the monthly fixed pay,285008.49,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0016,payroll_monthly_features,PI-D00002,EMP-0112,2025-10-01,0.234,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,272123.47,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0017,payroll_monthly_features,PI-005821,EMP-0416,2026-06-01,0.364,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 3.1x the usual for this role,269264.1,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0018,payroll_monthly_features,PI-005583,EMP-0660,2026-05-01,0.683,Y,GROSS_ABOVE_NORM,Gross is 10.4x the monthly fixed pay,239224.14,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0019,payroll_monthly_features,PI-003474,EMP-0574,2025-12-01,0.357,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 2.9x the usual for this role,227331.1,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0020,payroll_monthly_features,PI-004686,EMP-0574,2026-03-01,0.357,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 2.9x the usual for this role,227331.1,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0021,payroll_monthly_features,PI-002761,EMP-0011,2025-11-01,0.672,Y,GROSS_ABOVE_NORM,Gross is 10.1x the monthly fixed pay,219489.75,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0022,payroll_monthly_features,PI-005048,EMP-0503,2026-04-01,0.845,Y,ZERO_PAY,Active employee shows zero pay,195104.27,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0023,payroll_monthly_features,PI-000388,EMP-0004,2025-05-01,0.34,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 2.5x the usual for this role,193986.8,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0024,payroll_monthly_features,PI-005869,EMP-0503,2026-06-01,1.0,Y,NEGATIVE_NET_PAY,Deductions exceed gross pay,174244.25,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0025,payroll_monthly_features,PI-005500,EMP-0569,2026-05-01,0.321,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 3.3x the usual for this role,166459.4,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0026,payroll_monthly_features,PI-007174,EMP-0554,2026-09-01,0.335,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 2.9x the usual for this role,159745.15,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0027,payroll_monthly_features,PI-D00008,EMP-0218,2025-05-01,0.208,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,157942.92,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0028,payroll_monthly_features,PI-004191,EMP-0441,2026-02-01,0.323,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 3.1x the usual for this role,151101.3,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0029,payroll_monthly_features,PI-005511,EMP-0580,2026-05-01,0.323,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 3.1x the usual for this role,148619.4,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0030,payroll_monthly_features,PI-005057,EMP-0516,2026-04-01,0.445,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 3.1x the usual for this role,148584.8,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0031,payroll_monthly_features,PI-004865,EMP-0142,2026-04-01,0.836,Y,ZERO_PAY,Active employee shows zero pay,139318.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0032,payroll_monthly_features,PI-004581,EMP-0409,2026-03-01,0.332,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 3.0x the usual for this role,137588.23,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0033,payroll_monthly_features,PI-D00010,EMP-0408,2025-05-01,0.051,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,136809.04,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0034,payroll_monthly_features,PI-006331,EMP-0571,2026-07-01,0.324,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 2.7x the usual for this role,120753.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0035,payroll_monthly_features,PI-D00009,EMP-0590,2026-05-01,0.031,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,117934.5,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0036,payroll_monthly_features,PI-D00012,EMP-0411,2025-07-01,0.025,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,104259.17,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0037,payroll_monthly_features,PI-D00005,EMP-0579,2026-04-01,0.005,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,104164.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0038,payroll_monthly_features,PI-D00001,EMP-0179,2026-02-01,0.014,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,86641.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0039,payroll_monthly_features,PI-D00014,EMP-0585,2025-06-01,0.01,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,77018.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0040,payroll_monthly_features,PI-D00015,EMP-0092,2026-06-01,0.009,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,71903.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0041,payroll_monthly_features,PI-D00013,EMP-0250,2025-05-01,0.004,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,61282.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0042,payroll_monthly_features,PI-006909,EMP-0031,2026-09-01,0.331,Y,FIXED_PAY_ABOVE_ROLE,Fixed pay is 2.6x the usual for this role,59073.6,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0043,payroll_monthly_features,PI-004734,EMP-0627,2026-03-01,0.785,Y,ZERO_PAY,Active employee shows zero pay,56040.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0044,payroll_monthly_features,PI-D00004,EMP-0386,2026-03-01,0.02,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,55064.51,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0045,payroll_monthly_features,PI-D00007,EMP-0012,2026-02-01,0.008,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,51915.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0046,payroll_monthly_features,PI-005640,EMP-0047,2026-06-01,0.785,Y,ZERO_PAY,Active employee shows zero pay,51835.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0047,payroll_monthly_features,PI-000493,EMP-0209,2025-05-01,0.66,Y,NEGATIVE_NET_PAY,Deductions exceed gross pay,44459.97,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0048,payroll_monthly_features,PI-D00011,EMP-0622,2026-02-01,0.003,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,41222.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0049,payroll_monthly_features,PI-D00006,EMP-0430,2026-02-01,0.005,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,38306.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0050,payroll_monthly_features,PI-001866,EMP-0540,2025-08-01,0.781,Y,ZERO_PAY,Active employee shows zero pay,37945.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0051,payroll_monthly_features,PI-D00003,EMP-0691,2026-07-01,0.229,Y,DUPLICATE_PAYMENT,Second payment for the same employee and month,36370.36,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0052,payroll_monthly_features,PI-000696,EMP-0530,2025-05-01,0.433,Y,GROSS_BELOW_EXPECTED,Gross is well below fixed pay with no leave without pay,31647.96,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0053,payroll_monthly_features,PI-001298,EMP-0275,2025-07-01,0.426,Y,GROSS_BELOW_EXPECTED,Gross is well below fixed pay with no leave without pay,30431.52,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0054,payroll_monthly_features,PI-002209,EMP-0464,2025-09-01,0.675,Y,OVERTIME_ABOVE_CAP,99 paid overtime hours exceeds the 50-hour cap,24391.94,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0055,payroll_monthly_features,PI-003529,EMP-0635,2025-12-01,0.68,Y,OVERTIME_ABOVE_CAP,102 paid overtime hours exceeds the 50-hour cap,24007.32,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0056,payroll_monthly_features,PI-004111,EMP-0304,2026-02-01,0.355,Y,GROSS_BELOW_EXPECTED,Gross is well below fixed pay with no leave without pay,23645.28,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0057,payroll_monthly_features,PI-000281,EMP-0485,2025-04-01,0.754,Y,OVERTIME_ABOVE_CAP,96 paid overtime hours exceeds the 50-hour cap,20990.76,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0058,payroll_monthly_features,PI-000154,EMP-0302,2025-04-01,0.737,Y,OVERTIME_ABOVE_CAP,81 paid overtime hours exceeds the 50-hour cap,17757.04,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0059,payroll_monthly_features,PI-000585,EMP-0375,2025-05-01,0.314,Y,GROSS_BELOW_EXPECTED,Gross is well below fixed pay with no leave without pay,17253.72,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0060,payroll_monthly_features,PI-002956,EMP-0398,2025-11-01,0.303,Y,GROSS_BELOW_EXPECTED,Gross is well below fixed pay with no leave without pay,15835.92,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0061,payroll_monthly_features,PI-005205,EMP-0691,2026-04-01,0.625,Y,OVERTIME_ABOVE_CAP,78 paid overtime hours exceeds the 50-hour cap,12243.9,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0062,payroll_monthly_features,PI-005443,EMP-0469,2026-05-01,0.641,Y,NEGATIVE_NET_PAY,Deductions exceed gross pay,12186.5,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0063,payroll_monthly_features,PI-006680,EMP-0441,2026-08-01,0.252,Y,GROSS_BELOW_EXPECTED,Gross is well below fixed pay with no leave without pay,9402.84,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0064,payroll_monthly_features,PI-006067,EMP-0057,2026-07-01,0.65,Y,NEGATIVE_NET_PAY,Deductions exceed gross pay,8985.7,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0065,payroll_monthly_features,PI-002777,EMP-0041,2025-11-01,0.641,Y,OVERTIME_ABOVE_CAP,78 paid overtime hours exceeds the 50-hour cap,8524.92,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0066,payroll_monthly_features,PI-005994,EMP-0662,2026-06-01,0.256,Y,GROSS_BELOW_EXPECTED,Gross is well below fixed pay with no leave without pay,7903.8,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0067,payroll_monthly_features,PI-003431,EMP-0516,2025-12-01,0.255,Y,GROSS_BELOW_EXPECTED,Gross is well below fixed pay with no leave without pay,7787.16,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0068,payroll_monthly_features,PI-003094,EMP-0588,2025-11-01,0.65,Y,NEGATIVE_NET_PAY,Deductions exceed gross pay,7570.9,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0069,payroll_monthly_features,PI-001481,EMP-0546,2025-07-01,0.256,Y,GROSS_BELOW_EXPECTED,Gross is well below fixed pay with no leave without pay,7430.76,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0070,payroll_monthly_features,PI-006858,EMP-0690,2026-08-01,0.652,Y,NEGATIVE_NET_PAY,Deductions exceed gross pay,6120.8,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0071,payroll_monthly_features,PI-000741,EMP-0578,2025-05-01,0.714,Y,NEGATIVE_NET_PAY,Deductions exceed gross pay,4210.88,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0072,payroll_monthly_features,PI-002360,EMP-0013,2025-10-01,0.366,Y,NET_PAY_MISMATCH,"Net pay differs from gross minus deductions by Rs 4,200",4200.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0073,payroll_monthly_features,PI-005556,EMP-0633,2026-05-01,0.704,Y,NEGATIVE_NET_PAY,Deductions exceed gross pay,3395.71,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0074,payroll_monthly_features,PI-006886,EMP-0718,2026-08-01,0.583,Y,OVERTIME_ABOVE_CAP,57 paid overtime hours exceeds the 50-hour cap,2842.63,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0075,payroll_monthly_features,PI-002135,EMP-0349,2025-09-01,0.591,Y,OVERTIME_ABOVE_CAP,57 paid overtime hours exceeds the 50-hour cap,1907.77,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0076,payroll_monthly_features,PI-000840,EMP-0134,2025-06-01,0.266,Y,NET_PAY_MISMATCH,Net pay differs from gross minus deductions by Rs 240,240.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0077,payroll_monthly_features,PI-005151,EMP-0635,2026-04-01,0.41,Y,NET_PAY_MISMATCH,Net pay differs from gross minus deductions by Rs 238,237.85,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0078,payroll_monthly_features,PI-006867,EMP-0699,2026-08-01,0.309,Y,NET_PAY_MISMATCH,Net pay differs from gross minus deductions by Rs 204,204.12,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0079,payroll_monthly_features,PI-003389,EMP-0445,2025-12-01,0.888,Y,GROSS_ABOVE_NORM,Gross is 3.2x the monthly fixed pay,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0080,payroll_monthly_features,PI-002240,EMP-0513,2025-09-01,0.876,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0081,payroll_monthly_features,PI-003373,EMP-0423,2025-12-01,0.843,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0082,payroll_monthly_features,PI-003429,EMP-0513,2025-12-01,0.802,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0083,payroll_monthly_features,PI-000998,EMP-0423,2025-06-01,0.797,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0084,payroll_monthly_features,PI-005876,EMP-0513,2026-06-01,0.783,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0085,payroll_monthly_features,PI-003284,EMP-0266,2025-12-01,0.735,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0086,payroll_monthly_features,PI-004573,EMP-0398,2026-03-01,0.7,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0087,payroll_monthly_features,PI-003502,EMP-0605,2025-12-01,0.692,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0088,payroll_monthly_features,PI-006901,EMP-0013,2026-09-01,0.683,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0089,payroll_monthly_features,PI-004504,EMP-0266,2026-03-01,0.676,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0090,payroll_monthly_features,PI-003526,EMP-0632,2025-12-01,0.666,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0091,payroll_monthly_features,PI-006999,EMP-0233,2026-09-01,0.631,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0092,payroll_monthly_features,PI-003207,EMP-0098,2025-12-01,0.608,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0093,payroll_monthly_features,PI-005945,EMP-0610,2026-06-01,0.605,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0094,payroll_monthly_features,PI-002179,EMP-0423,2025-09-01,0.6,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0095,payroll_monthly_features,PI-000051,EMP-0097,2025-04-01,0.593,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0096,payroll_monthly_features,PI-005022,EMP-0453,2026-04-01,0.582,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0097,payroll_monthly_features,PI-002125,EMP-0332,2025-09-01,0.563,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0098,payroll_monthly_features,PI-006815,EMP-0642,2026-08-01,0.559,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0099,payroll_monthly_features,PI-000231,EMP-0423,2025-04-01,0.551,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.01,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0100,payroll_monthly_features,PI-002159,EMP-0398,2025-09-01,0.939,Y,GROSS_ABOVE_NORM,Gross is 3.2x the monthly fixed pay,-0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0101,payroll_monthly_features,PI-004682,EMP-0570,2026-03-01,0.89,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0102,payroll_monthly_features,PI-007300,EMP-0705,2026-09-01,0.871,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0103,payroll_monthly_features,PI-004643,EMP-0513,2026-03-01,0.87,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0104,payroll_monthly_features,PI-005937,EMP-0600,2026-06-01,0.865,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0105,payroll_monthly_features,PI-006004,EMP-0673,2026-06-01,0.863,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0106,payroll_monthly_features,PI-004758,EMP-0652,2026-03-01,0.862,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0107,payroll_monthly_features,PI-007098,EMP-0423,2026-09-01,0.856,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0108,payroll_monthly_features,PI-001064,EMP-0513,2025-06-01,0.853,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0109,payroll_monthly_features,PI-004714,EMP-0605,2026-03-01,0.853,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0110,payroll_monthly_features,PI-005670,EMP-0103,2026-06-01,0.852,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0111,payroll_monthly_features,PI-005873,EMP-0509,2026-06-01,0.852,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0112,payroll_monthly_features,PI-001090,EMP-0542,2025-06-01,0.85,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0113,payroll_monthly_features,PI-000904,EMP-0266,2025-06-01,0.839,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0114,payroll_monthly_features,PI-001057,EMP-0506,2025-06-01,0.831,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0115,payroll_monthly_features,PI-004887,EMP-0198,2026-04-01,0.824,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0116,payroll_monthly_features,PI-007146,EMP-0509,2026-09-01,0.818,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0117,payroll_monthly_features,PI-002086,EMP-0266,2025-09-01,0.801,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0118,payroll_monthly_features,PI-004606,EMP-0445,2026-03-01,0.801,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0119,payroll_monthly_features,PI-002324,EMP-0610,2025-09-01,0.798,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0120,payroll_monthly_features,PI-001115,EMP-0570,2025-06-01,0.797,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0121,payroll_monthly_features,PI-005825,EMP-0423,2026-06-01,0.789,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0122,payroll_monthly_features,PI-003241,EMP-0169,2025-12-01,0.788,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0123,payroll_monthly_features,PI-005629,EMP-0026,2026-06-01,0.78,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0124,payroll_monthly_features,PI-005984,EMP-0652,2026-06-01,0.779,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0125,payroll_monthly_features,PI-004590,EMP-0423,2026-03-01,0.776,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0126,payroll_monthly_features,PI-007210,EMP-0605,2026-09-01,0.773,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0127,payroll_monthly_features,PI-007271,EMP-0673,2026-09-01,0.773,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0128,payroll_monthly_features,PI-001024,EMP-0457,2025-06-01,0.77,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0129,payroll_monthly_features,PI-005940,EMP-0605,2026-06-01,0.768,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0130,payroll_monthly_features,PI-005808,EMP-0398,2026-06-01,0.766,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0131,payroll_monthly_features,PI-005839,EMP-0445,2026-06-01,0.766,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0132,payroll_monthly_features,PI-003499,EMP-0600,2025-12-01,0.763,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0133,payroll_monthly_features,PI-002299,EMP-0583,2025-09-01,0.76,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0134,payroll_monthly_features,PI-005760,EMP-0304,2026-06-01,0.754,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0135,payroll_monthly_features,PI-002286,EMP-0570,2025-09-01,0.75,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0136,payroll_monthly_features,PI-007269,EMP-0670,2026-09-01,0.739,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0137,payroll_monthly_features,PI-004432,EMP-0103,2026-03-01,0.733,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0138,payroll_monthly_features,PI-007039,EMP-0309,2026-09-01,0.725,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0139,payroll_monthly_features,PI-006906,EMP-0026,2026-09-01,0.723,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0140,payroll_monthly_features,PI-002114,EMP-0314,2025-09-01,0.72,Y,GROSS_ABOVE_NORM,Gross is 3.2x the monthly fixed pay,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0141,payroll_monthly_features,PI-002145,EMP-0371,2025-09-01,0.717,Y,GROSS_ABOVE_NORM,Gross is 3.0x the monthly fixed pay,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0142,payroll_monthly_features,PI-007209,EMP-0604,2026-09-01,0.716,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0143,payroll_monthly_features,PI-000964,EMP-0371,2025-06-01,0.715,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0144,payroll_monthly_features,PI-000925,EMP-0304,2025-06-01,0.714,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0145,payroll_monthly_features,PI-000912,EMP-0280,2025-06-01,0.71,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0146,payroll_monthly_features,PI-002094,EMP-0280,2025-09-01,0.71,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0147,payroll_monthly_features,PI-004528,EMP-0309,2026-03-01,0.71,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0148,payroll_monthly_features,PI-000785,EMP-0030,2025-06-01,0.709,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0149,payroll_monthly_features,PI-005781,EMP-0338,2026-06-01,0.708,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0150,payroll_monthly_features,PI-004695,EMP-0583,2026-03-01,0.707,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0151,payroll_monthly_features,PI-000783,EMP-0026,2025-06-01,0.706,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0152,payroll_monthly_features,PI-006994,EMP-0212,2026-09-01,0.706,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0153,payroll_monthly_features,PI-002062,EMP-0212,2025-09-01,0.705,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0154,payroll_monthly_features,PI-004390,EMP-0026,2026-03-01,0.705,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0155,payroll_monthly_features,PI-007118,EMP-0457,2026-09-01,0.702,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0156,payroll_monthly_features,PI-000878,EMP-0212,2025-06-01,0.7,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0157,payroll_monthly_features,PI-005663,EMP-0094,2026-06-01,0.7,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0158,payroll_monthly_features,PI-004478,EMP-0207,2026-03-01,0.698,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0159,payroll_monthly_features,PI-005845,EMP-0457,2026-06-01,0.694,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0160,payroll_monthly_features,PI-005923,EMP-0583,2026-06-01,0.687,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0161,payroll_monthly_features,PI-007215,EMP-0610,2026-09-01,0.687,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0162,payroll_monthly_features,PI-005630,EMP-0029,2026-06-01,0.686,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0163,payroll_monthly_features,PI-005716,EMP-0207,2026-06-01,0.68,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0164,payroll_monthly_features,PI-003501,EMP-0604,2025-12-01,0.679,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0165,payroll_monthly_features,PI-000978,EMP-0398,2025-06-01,0.678,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0166,payroll_monthly_features,PI-004385,EMP-0013,2026-03-01,0.675,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0167,payroll_monthly_features,PI-002195,EMP-0445,2025-09-01,0.673,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0168,payroll_monthly_features,PI-003326,EMP-0338,2025-12-01,0.672,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0169,payroll_monthly_features,PI-004429,EMP-0098,2026-03-01,0.672,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0170,payroll_monthly_features,PI-007068,EMP-0371,2026-09-01,0.672,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0171,payroll_monthly_features,PI-001969,EMP-0029,2025-09-01,0.669,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0172,payroll_monthly_features,PI-003488,EMP-0588,2025-12-01,0.667,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0173,payroll_monthly_features,PI-005052,EMP-0509,2026-04-01,0.667,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0174,payroll_monthly_features,PI-004512,EMP-0280,2026-03-01,0.666,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0175,payroll_monthly_features,PI-000932,EMP-0314,2025-06-01,0.665,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0176,payroll_monthly_features,PI-004923,EMP-0276,2026-04-01,0.661,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0177,payroll_monthly_features,PI-005664,EMP-0095,2026-06-01,0.656,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0178,payroll_monthly_features,PI-002067,EMP-0233,2025-09-01,0.655,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0179,payroll_monthly_features,PI-003341,EMP-0371,2025-12-01,0.654,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0180,payroll_monthly_features,PI-000135,EMP-0266,2025-04-01,0.653,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0181,payroll_monthly_features,PI-004425,EMP-0094,2026-03-01,0.652,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0182,payroll_monthly_features,PI-005631,EMP-0030,2026-06-01,0.651,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0183,payroll_monthly_features,PI-001107,EMP-0561,2025-06-01,0.647,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0184,payroll_monthly_features,PI-000056,EMP-0107,2025-04-01,0.646,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0185,payroll_monthly_features,PI-004885,EMP-0190,2026-04-01,0.646,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0186,payroll_monthly_features,PI-007197,EMP-0588,2026-09-01,0.645,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0187,payroll_monthly_features,PI-000826,EMP-0103,2025-06-01,0.644,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0188,payroll_monthly_features,PI-002008,EMP-0098,2025-09-01,0.644,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0189,payroll_monthly_features,PI-000274,EMP-0478,2025-04-01,0.643,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0190,payroll_monthly_features,PI-002923,EMP-0332,2025-11-01,0.642,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0191,payroll_monthly_features,PI-003167,EMP-0026,2025-12-01,0.641,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0192,payroll_monthly_features,PI-004640,EMP-0509,2026-03-01,0.641,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0193,payroll_monthly_features,PI-004863,EMP-0138,2026-04-01,0.639,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0194,payroll_monthly_features,PI-007017,EMP-0266,2026-09-01,0.633,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0195,payroll_monthly_features,PI-000823,EMP-0098,2025-06-01,0.632,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0196,payroll_monthly_features,PI-004642,EMP-0512,2026-03-01,0.632,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0197,payroll_monthly_features,PI-004881,EMP-0184,2026-04-01,0.632,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0198,payroll_monthly_features,PI-000080,EMP-0149,2025-04-01,0.631,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0199,payroll_monthly_features,PI-001970,EMP-0030,2025-09-01,0.631,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0200,payroll_monthly_features,PI-004954,EMP-0331,2026-04-01,0.631,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0201,payroll_monthly_features,PI-000100,EMP-0198,2025-04-01,0.629,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0202,payroll_monthly_features,PI-000885,EMP-0233,2025-06-01,0.627,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0203,payroll_monthly_features,PI-003322,EMP-0332,2025-12-01,0.627,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0204,payroll_monthly_features,PI-000778,EMP-0013,2025-06-01,0.626,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0205,payroll_monthly_features,PI-003470,EMP-0570,2025-12-01,0.626,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0206,payroll_monthly_features,PI-005997,EMP-0665,2026-06-01,0.624,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0207,payroll_monthly_features,PI-006940,EMP-0094,2026-09-01,0.624,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0208,payroll_monthly_features,PI-005085,EMP-0560,2026-04-01,0.623,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0209,payroll_monthly_features,PI-000031,EMP-0059,2025-04-01,0.621,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0210,payroll_monthly_features,PI-000037,EMP-0072,2025-04-01,0.619,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0211,payroll_monthly_features,PI-001968,EMP-0026,2025-09-01,0.618,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0212,payroll_monthly_features,PI-003168,EMP-0029,2025-12-01,0.617,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0213,payroll_monthly_features,PI-007253,EMP-0652,2026-09-01,0.617,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0214,payroll_monthly_features,PI-000017,EMP-0035,2025-04-01,0.615,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0215,payroll_monthly_features,PI-000025,EMP-0049,2025-04-01,0.614,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0216,payroll_monthly_features,PI-002521,EMP-0332,2025-10-01,0.614,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0217,payroll_monthly_features,PI-003292,EMP-0280,2025-12-01,0.614,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0218,payroll_monthly_features,PI-005035,EMP-0479,2026-04-01,0.61,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0219,payroll_monthly_features,PI-004960,EMP-0344,2026-04-01,0.608,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0220,payroll_monthly_features,PI-002215,EMP-0476,2025-09-01,0.604,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0221,payroll_monthly_features,PI-007148,EMP-0512,2026-09-01,0.604,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0222,payroll_monthly_features,PI-004481,EMP-0212,2026-03-01,0.603,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0223,payroll_monthly_features,PI-001133,EMP-0588,2025-06-01,0.599,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0224,payroll_monthly_features,PI-002622,EMP-0494,2025-10-01,0.599,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0225,payroll_monthly_features,PI-000094,EMP-0186,2025-04-01,0.598,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0226,payroll_monthly_features,PI-006976,EMP-0169,2026-09-01,0.595,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0227,payroll_monthly_features,PI-007112,EMP-0445,2026-09-01,0.594,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0228,payroll_monthly_features,PI-004795,EMP-0004,2026-04-01,0.591,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0229,payroll_monthly_features,PI-004950,EMP-0325,2026-04-01,0.591,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0230,payroll_monthly_features,PI-005911,EMP-0570,2026-06-01,0.591,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0231,payroll_monthly_features,PI-005765,EMP-0309,2026-06-01,0.589,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0232,payroll_monthly_features,PI-001128,EMP-0583,2025-06-01,0.588,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0233,payroll_monthly_features,PI-004810,EMP-0035,2026-04-01,0.588,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0234,payroll_monthly_features,PI-000159,EMP-0307,2025-04-01,0.587,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0235,payroll_monthly_features,PI-000264,EMP-0463,2025-04-01,0.58,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0236,payroll_monthly_features,PI-000090,EMP-0178,2025-04-01,0.577,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0237,payroll_monthly_features,PI-003723,EMP-0332,2026-01-01,0.577,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0238,payroll_monthly_features,PI-005053,EMP-0510,2026-04-01,0.577,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0239,payroll_monthly_features,PI-000174,EMP-0331,2025-04-01,0.575,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0240,payroll_monthly_features,PI-004820,EMP-0055,2026-04-01,0.574,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0241,payroll_monthly_features,PI-007182,EMP-0570,2026-09-01,0.571,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0242,payroll_monthly_features,PI-003483,EMP-0583,2025-12-01,0.569,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0243,payroll_monthly_features,PI-004811,EMP-0038,2026-04-01,0.569,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0244,payroll_monthly_features,PI-005103,EMP-0581,2026-04-01,0.568,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0245,payroll_monthly_features,PI-000150,EMP-0293,2025-04-01,0.565,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0246,payroll_monthly_features,PI-007081,EMP-0398,2026-09-01,0.565,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0247,payroll_monthly_features,PI-000280,EMP-0484,2025-04-01,0.564,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0248,payroll_monthly_features,PI-003507,EMP-0610,2025-12-01,0.559,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0249,payroll_monthly_features,PI-002112,EMP-0309,2025-09-01,0.558,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0250,payroll_monthly_features,PI-000701,EMP-0535,2025-05-01,0.557,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0251,payroll_monthly_features,PI-004870,EMP-0149,2026-04-01,0.557,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0252,payroll_monthly_features,PI-000053,EMP-0099,2025-04-01,0.556,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0253,payroll_monthly_features,PI-000169,EMP-0324,2025-04-01,0.556,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0254,payroll_monthly_features,PI-001060,EMP-0509,2025-06-01,0.555,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0255,payroll_monthly_features,PI-004796,EMP-0006,2026-04-01,0.553,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0256,payroll_monthly_features,PI-000028,EMP-0055,2025-04-01,0.552,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0257,payroll_monthly_features,PI-003265,EMP-0233,2025-12-01,0.552,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0258,payroll_monthly_features,PI-000121,EMP-0242,2025-04-01,0.551,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0259,payroll_monthly_features,PI-001727,EMP-0332,2025-08-01,0.551,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0260,payroll_monthly_features,PI-000943,EMP-0332,2025-06-01,0.549,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0261,payroll_monthly_features,PI-000195,EMP-0369,2025-04-01,0.548,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0262,payroll_monthly_features,PI-003169,EMP-0030,2025-12-01,0.548,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0263,payroll_monthly_features,PI-005667,EMP-0098,2026-06-01,0.548,Y,STATISTICAL_OUTLIER,Unusual combination of pay ratios versus all other payslips,0.0,iforest-rules-payroll-0.1,2026-10-27 17:41:15
+AN-0264,attendance_monthly_features,AF-03170,EMP-0356,2025-07-01,1.0,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0265,attendance_monthly_features,AF-02819,EMP-0318,2026-06-01,0.994,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0266,attendance_monthly_features,AF-05918,EMP-0585,2025-09-01,0.994,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0267,attendance_monthly_features,AF-06802,EMP-0646,2026-06-01,0.994,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0268,attendance_monthly_features,AF-03112,EMP-0347,2026-09-01,0.991,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0269,attendance_monthly_features,AF-05447,EMP-0553,2026-09-01,0.991,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0270,attendance_monthly_features,AF-06635,EMP-0633,2026-08-01,0.991,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0271,attendance_monthly_features,AF-00494,EMP-0056,2025-11-01,0.983,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0272,attendance_monthly_features,AF-00736,EMP-0087,2026-05-01,0.983,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0273,attendance_monthly_features,AF-04333,EMP-0460,2025-10-01,0.983,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0274,attendance_monthly_features,AF-05661,EMP-0570,2025-11-01,0.983,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0275,attendance_monthly_features,AF-02087,EMP-0246,2025-08-01,0.973,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0276,attendance_monthly_features,AF-05875,EMP-0582,2026-01-01,0.973,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0277,attendance_monthly_features,AF-07324,EMP-0730,2026-09-01,0.973,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0278,attendance_monthly_features,AF-06443,EMP-0619,2026-08-01,0.972,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0279,attendance_monthly_features,AF-01620,EMP-0188,2025-04-01,0.924,Y,LONG_UNPAID_ABSENCE,14 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0280,attendance_monthly_features,AF-03098,EMP-0347,2025-07-01,0.922,Y,LONG_UNPAID_ABSENCE,13 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0281,attendance_monthly_features,AF-02651,EMP-0305,2025-12-01,0.904,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0282,attendance_monthly_features,AF-04681,EMP-0494,2025-09-01,0.897,Y,LONG_UNPAID_ABSENCE,13 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0283,attendance_monthly_features,AF-00792,EMP-0092,2026-07-01,0.876,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0284,attendance_monthly_features,AF-01599,EMP-0184,2026-07-01,0.876,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0285,attendance_monthly_features,AF-03208,EMP-0361,2026-07-01,0.876,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0286,attendance_monthly_features,AF-05048,EMP-0522,2026-07-01,0.876,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0287,attendance_monthly_features,AF-02473,EMP-0285,2026-08-01,0.867,Y,LONG_UNPAID_ABSENCE,13 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0288,attendance_monthly_features,AF-06074,EMP-0594,2026-07-01,0.86,Y,LONG_UNPAID_ABSENCE,14 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0289,attendance_monthly_features,AF-00927,EMP-0100,2025-10-01,0.859,Y,LONG_UNPAID_ABSENCE,14 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0290,attendance_monthly_features,AF-00791,EMP-0092,2026-06-01,0.856,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0291,attendance_monthly_features,AF-02738,EMP-0313,2025-09-01,0.856,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0292,attendance_monthly_features,AF-02741,EMP-0313,2025-12-01,0.856,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0293,attendance_monthly_features,AF-02904,EMP-0329,2025-12-01,0.856,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0294,attendance_monthly_features,AF-03207,EMP-0361,2026-06-01,0.856,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0295,attendance_monthly_features,AF-05029,EMP-0521,2026-06-01,0.856,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0296,attendance_monthly_features,AF-05030,EMP-0521,2026-07-01,0.856,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0297,attendance_monthly_features,AF-05047,EMP-0522,2026-06-01,0.856,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0298,attendance_monthly_features,AF-00789,EMP-0092,2026-04-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0299,attendance_monthly_features,AF-00790,EMP-0092,2026-05-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0300,attendance_monthly_features,AF-00793,EMP-0092,2026-08-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0301,attendance_monthly_features,AF-01600,EMP-0184,2026-08-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0302,attendance_monthly_features,AF-01601,EMP-0184,2026-09-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0303,attendance_monthly_features,AF-02739,EMP-0313,2025-10-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0304,attendance_monthly_features,AF-02740,EMP-0313,2025-11-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0305,attendance_monthly_features,AF-02902,EMP-0329,2025-10-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0306,attendance_monthly_features,AF-02903,EMP-0329,2025-11-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0307,attendance_monthly_features,AF-02906,EMP-0329,2026-02-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0308,attendance_monthly_features,AF-02907,EMP-0329,2026-03-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0309,attendance_monthly_features,AF-03209,EMP-0361,2026-08-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0310,attendance_monthly_features,AF-03210,EMP-0361,2026-09-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0311,attendance_monthly_features,AF-05025,EMP-0521,2026-02-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0312,attendance_monthly_features,AF-05026,EMP-0521,2026-03-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0313,attendance_monthly_features,AF-05027,EMP-0521,2026-04-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0314,attendance_monthly_features,AF-05028,EMP-0521,2026-05-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0315,attendance_monthly_features,AF-05044,EMP-0522,2026-03-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0316,attendance_monthly_features,AF-05045,EMP-0522,2026-04-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0317,attendance_monthly_features,AF-05046,EMP-0522,2026-05-01,0.854,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0318,attendance_monthly_features,AF-04604,EMP-0484,2025-12-01,0.85,Y,LONG_UNPAID_ABSENCE,10 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0319,attendance_monthly_features,AF-01343,EMP-0147,2026-01-01,0.848,Y,LONG_UNPAID_ABSENCE,9 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0320,attendance_monthly_features,AF-04182,EMP-0447,2026-08-01,0.845,Y,LONG_UNPAID_ABSENCE,14 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0321,attendance_monthly_features,AF-05809,EMP-0578,2026-03-01,0.843,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0322,attendance_monthly_features,AF-02205,EMP-0256,2025-09-01,0.841,Y,LONG_UNPAID_ABSENCE,12 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0323,attendance_monthly_features,AF-04263,EMP-0456,2025-12-01,0.838,Y,LONG_UNPAID_ABSENCE,11 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0324,attendance_monthly_features,AF-06601,EMP-0630,2026-02-01,0.838,Y,LONG_UNPAID_ABSENCE,8 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0325,attendance_monthly_features,AF-02737,EMP-0313,2025-08-01,0.832,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0326,attendance_monthly_features,AF-02905,EMP-0329,2026-01-01,0.832,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0327,attendance_monthly_features,AF-01480,EMP-0158,2026-07-01,0.831,Y,LONG_UNPAID_ABSENCE,11 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0328,attendance_monthly_features,AF-00345,EMP-0041,2026-03-01,0.827,Y,LONG_UNPAID_ABSENCE,9 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0329,attendance_monthly_features,AF-02170,EMP-0254,2025-10-01,0.827,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0330,attendance_monthly_features,AF-04406,EMP-0466,2026-09-01,0.826,Y,LONG_UNPAID_ABSENCE,8 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0331,attendance_monthly_features,AF-03908,EMP-0426,2026-02-01,0.823,Y,LONG_UNPAID_ABSENCE,13 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0332,attendance_monthly_features,AF-02143,EMP-0249,2026-07-01,0.818,Y,LONG_UNPAID_ABSENCE,13 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0333,attendance_monthly_features,AF-05043,EMP-0522,2026-02-01,0.812,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0334,attendance_monthly_features,AF-06914,EMP-0656,2026-08-01,0.81,Y,LONG_UNPAID_ABSENCE,11 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0335,attendance_monthly_features,AF-04174,EMP-0447,2025-12-01,0.808,Y,LONG_UNPAID_ABSENCE,13 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0336,attendance_monthly_features,AF-06990,EMP-0664,2026-04-01,0.804,Y,LONG_UNPAID_ABSENCE,9 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0337,attendance_monthly_features,AF-03762,EMP-0414,2025-12-01,0.798,Y,LONG_UNPAID_ABSENCE,12 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0338,attendance_monthly_features,AF-01598,EMP-0184,2026-06-01,0.791,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0339,attendance_monthly_features,AF-01106,EMP-0125,2025-10-01,0.786,Y,LONG_UNPAID_ABSENCE,10 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0340,attendance_monthly_features,AF-02047,EMP-0244,2025-04-01,0.785,Y,LONG_UNPAID_ABSENCE,10 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0341,attendance_monthly_features,AF-03086,EMP-0346,2026-01-01,0.781,Y,LONG_UNPAID_ABSENCE,9 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0342,attendance_monthly_features,AF-03460,EMP-0388,2026-06-01,0.78,Y,LONG_UNPAID_ABSENCE,8 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0343,attendance_monthly_features,AF-04665,EMP-0489,2026-07-01,0.778,Y,LONG_UNPAID_ABSENCE,9 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0344,attendance_monthly_features,AF-07269,EMP-0709,2026-06-01,0.776,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0345,attendance_monthly_features,AF-07063,EMP-0673,2026-01-01,0.774,Y,NO_ATTENDANCE,No presence recorded for the whole month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0346,attendance_monthly_features,AF-07135,EMP-0683,2026-03-01,0.773,Y,LONG_UNPAID_ABSENCE,10 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0347,attendance_monthly_features,AF-01848,EMP-0212,2025-11-01,0.77,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0348,attendance_monthly_features,AF-03206,EMP-0361,2026-05-01,0.769,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0349,attendance_monthly_features,AF-00144,EMP-0019,2025-08-01,0.765,Y,LONG_UNPAID_ABSENCE,10 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0350,attendance_monthly_features,AF-01872,EMP-0218,2025-12-01,0.765,Y,LONG_UNPAID_ABSENCE,11 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0351,attendance_monthly_features,AF-02742,EMP-0313,2026-01-01,0.763,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0352,attendance_monthly_features,AF-03424,EMP-0382,2026-07-01,0.758,Y,LONG_UNPAID_ABSENCE,11 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0353,attendance_monthly_features,AF-05439,EMP-0553,2026-01-01,0.757,Y,LONG_UNPAID_ABSENCE,10 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0354,attendance_monthly_features,AF-02766,EMP-0314,2026-07-01,0.756,Y,LONG_UNPAID_ABSENCE,11 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0355,attendance_monthly_features,AF-04599,EMP-0484,2025-07-01,0.75,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0356,attendance_monthly_features,AF-00065,EMP-0011,2026-02-01,0.749,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0357,attendance_monthly_features,AF-06818,EMP-0648,2025-10-01,0.748,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0358,attendance_monthly_features,AF-06369,EMP-0615,2025-10-01,0.747,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0359,attendance_monthly_features,AF-04371,EMP-0464,2025-04-01,0.746,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0360,attendance_monthly_features,AF-02951,EMP-0332,2025-05-01,0.745,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0361,attendance_monthly_features,AF-06738,EMP-0641,2026-02-01,0.744,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0362,attendance_monthly_features,AF-01115,EMP-0125,2026-07-01,0.743,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0363,attendance_monthly_features,AF-01814,EMP-0208,2026-01-01,0.743,Y,LONG_UNPAID_ABSENCE,9 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0364,attendance_monthly_features,AF-01373,EMP-0149,2025-07-01,0.74,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0365,attendance_monthly_features,AF-00788,EMP-0092,2026-03-01,0.737,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0366,attendance_monthly_features,AF-00851,EMP-0096,2025-06-01,0.737,Y,LONG_UNPAID_ABSENCE,9 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0367,attendance_monthly_features,AF-04538,EMP-0480,2026-06-01,0.737,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0368,attendance_monthly_features,AF-05244,EMP-0539,2026-07-01,0.73,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0369,attendance_monthly_features,AF-04228,EMP-0452,2025-11-01,0.725,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0370,attendance_monthly_features,AF-05545,EMP-0561,2025-07-01,0.725,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0371,attendance_monthly_features,AF-04439,EMP-0469,2026-03-01,0.724,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0372,attendance_monthly_features,AF-00266,EMP-0034,2025-04-01,0.723,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0373,attendance_monthly_features,AF-05392,EMP-0549,2026-06-01,0.723,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0374,attendance_monthly_features,AF-00761,EMP-0089,2025-06-01,0.722,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0375,attendance_monthly_features,AF-00263,EMP-0032,2026-07-01,0.718,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0376,attendance_monthly_features,AF-04715,EMP-0499,2025-07-01,0.717,Y,LONG_UNPAID_ABSENCE,9 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0377,attendance_monthly_features,AF-02171,EMP-0254,2025-11-01,0.716,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0378,attendance_monthly_features,AF-00623,EMP-0071,2026-02-01,0.715,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0379,attendance_monthly_features,AF-00458,EMP-0051,2026-08-01,0.712,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0380,attendance_monthly_features,AF-06186,EMP-0601,2025-10-01,0.71,Y,LONG_UNPAID_ABSENCE,8 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0381,attendance_monthly_features,AF-06206,EMP-0603,2025-05-01,0.71,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0382,attendance_monthly_features,AF-01213,EMP-0135,2025-09-01,0.706,Y,LONG_UNPAID_ABSENCE,8 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0383,attendance_monthly_features,AF-05949,EMP-0587,2025-04-01,0.706,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0384,attendance_monthly_features,AF-02322,EMP-0274,2025-04-01,0.704,Y,LONG_UNPAID_ABSENCE,9 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0385,attendance_monthly_features,AF-02350,EMP-0275,2026-04-01,0.699,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0386,attendance_monthly_features,AF-04386,EMP-0464,2026-07-01,0.696,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0387,attendance_monthly_features,AF-01667,EMP-0190,2026-03-01,0.694,Y,LONG_UNPAID_ABSENCE,9 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0388,attendance_monthly_features,AF-06679,EMP-0637,2025-08-01,0.694,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0389,attendance_monthly_features,AF-01500,EMP-0161,2026-09-01,0.693,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0390,attendance_monthly_features,AF-01455,EMP-0157,2025-12-01,0.691,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0391,attendance_monthly_features,AF-00794,EMP-0092,2026-09-01,0.69,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0392,attendance_monthly_features,AF-05264,EMP-0541,2026-02-01,0.69,Y,LONG_UNPAID_ABSENCE,8 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0393,attendance_monthly_features,AF-00852,EMP-0096,2025-07-01,0.689,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0394,attendance_monthly_features,AF-06364,EMP-0614,2025-10-01,0.687,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0395,attendance_monthly_features,AF-00122,EMP-0016,2025-04-01,0.684,Y,LONG_UNPAID_ABSENCE,7 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0396,attendance_monthly_features,AF-02580,EMP-0296,2026-07-01,0.683,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0397,attendance_monthly_features,AF-02697,EMP-0308,2025-04-01,0.682,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0398,attendance_monthly_features,AF-07224,EMP-0698,2026-05-01,0.682,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0399,attendance_monthly_features,AF-06133,EMP-0598,2025-06-01,0.68,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0400,attendance_monthly_features,AF-07078,EMP-0675,2026-06-01,0.68,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0401,attendance_monthly_features,AF-06218,EMP-0604,2026-03-01,0.679,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0402,attendance_monthly_features,AF-07209,EMP-0695,2026-05-01,0.674,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0403,attendance_monthly_features,AF-01504,EMP-0169,2025-07-01,0.664,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0404,attendance_monthly_features,AF-01863,EMP-0217,2025-05-01,0.657,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0405,attendance_monthly_features,AF-05049,EMP-0522,2026-08-01,0.657,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0406,attendance_monthly_features,AF-03671,EMP-0406,2026-03-01,0.656,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0407,attendance_monthly_features,AF-00582,EMP-0065,2025-09-01,0.655,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0408,attendance_monthly_features,AF-06413,EMP-0618,2025-06-01,0.655,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0409,attendance_monthly_features,AF-07079,EMP-0675,2026-07-01,0.655,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0410,attendance_monthly_features,AF-00875,EMP-0097,2025-12-01,0.654,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0411,attendance_monthly_features,AF-01426,EMP-0155,2025-08-01,0.654,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0412,attendance_monthly_features,AF-01789,EMP-0207,2025-06-01,0.653,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0413,attendance_monthly_features,AF-02251,EMP-0261,2026-07-01,0.652,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0414,attendance_monthly_features,AF-03674,EMP-0406,2026-06-01,0.651,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0415,attendance_monthly_features,AF-03378,EMP-0376,2025-09-01,0.649,Y,LONG_UNPAID_ABSENCE,8 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0416,attendance_monthly_features,AF-03767,EMP-0414,2026-05-01,0.649,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0417,attendance_monthly_features,AF-05702,EMP-0572,2026-04-01,0.649,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0418,attendance_monthly_features,AF-07051,EMP-0671,2026-01-01,0.642,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0419,attendance_monthly_features,AF-03013,EMP-0338,2025-04-01,0.641,Y,LONG_UNPAID_ABSENCE,7 consecutive unpaid absence days,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0420,attendance_monthly_features,AF-00668,EMP-0075,2025-05-01,0.631,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0421,attendance_monthly_features,AF-06598,EMP-0630,2025-11-01,0.631,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0422,attendance_monthly_features,AF-06926,EMP-0658,2025-12-01,0.627,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0423,attendance_monthly_features,AF-03084,EMP-0346,2025-11-01,0.624,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0424,attendance_monthly_features,AF-05799,EMP-0578,2025-05-01,0.618,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0425,attendance_monthly_features,AF-00328,EMP-0040,2025-12-01,0.614,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0426,attendance_monthly_features,AF-02736,EMP-0313,2025-07-01,0.614,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0427,attendance_monthly_features,AF-07219,EMP-0697,2026-05-01,0.612,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0428,attendance_monthly_features,AF-05196,EMP-0535,2026-07-01,0.611,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0429,attendance_monthly_features,AF-05650,EMP-0569,2026-06-01,0.611,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0430,attendance_monthly_features,AF-05811,EMP-0578,2026-05-01,0.608,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0431,attendance_monthly_features,AF-01995,EMP-0238,2025-06-01,0.607,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0432,attendance_monthly_features,AF-06445,EMP-0620,2025-06-01,0.606,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0433,attendance_monthly_features,AF-01031,EMP-0115,2025-04-01,0.605,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0434,attendance_monthly_features,AF-03479,EMP-0389,2026-09-01,0.605,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0435,attendance_monthly_features,AF-00243,EMP-0031,2026-05-01,0.604,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0436,attendance_monthly_features,AF-04357,EMP-0463,2025-08-01,0.604,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0437,attendance_monthly_features,AF-00649,EMP-0074,2025-04-01,0.602,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0438,attendance_monthly_features,AF-07273,EMP-0710,2026-06-01,0.601,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0439,attendance_monthly_features,AF-04978,EMP-0518,2025-11-01,0.599,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0440,attendance_monthly_features,AF-05060,EMP-0524,2026-01-01,0.599,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0441,attendance_monthly_features,AF-03931,EMP-0428,2025-07-01,0.598,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0442,attendance_monthly_features,AF-04374,EMP-0464,2025-07-01,0.597,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0443,attendance_monthly_features,AF-05805,EMP-0578,2025-11-01,0.594,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0444,attendance_monthly_features,AF-04013,EMP-0433,2026-05-01,0.593,Y,FREQUENT_LATE,14 late arrivals this month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0445,attendance_monthly_features,AF-01178,EMP-0133,2025-10-01,0.591,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0446,attendance_monthly_features,AF-06659,EMP-0635,2026-04-01,0.589,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0447,attendance_monthly_features,AF-04023,EMP-0434,2025-09-01,0.587,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0448,attendance_monthly_features,AF-00702,EMP-0079,2026-07-01,0.584,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0449,attendance_monthly_features,AF-06665,EMP-0636,2025-08-01,0.584,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0450,attendance_monthly_features,AF-00760,EMP-0089,2025-05-01,0.583,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0451,attendance_monthly_features,AF-03835,EMP-0420,2026-01-01,0.583,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0452,attendance_monthly_features,AF-05628,EMP-0568,2026-02-01,0.582,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0453,attendance_monthly_features,AF-05385,EMP-0549,2025-11-01,0.579,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0454,attendance_monthly_features,AF-04832,EMP-0508,2025-05-01,0.578,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0455,attendance_monthly_features,AF-00994,EMP-0110,2025-05-01,0.574,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0456,attendance_monthly_features,AF-01572,EMP-0179,2026-09-01,0.572,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0457,attendance_monthly_features,AF-06605,EMP-0630,2026-06-01,0.571,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0458,attendance_monthly_features,AF-07130,EMP-0682,2026-02-01,0.571,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0459,attendance_monthly_features,AF-07162,EMP-0687,2026-03-01,0.571,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0460,attendance_monthly_features,AF-00532,EMP-0059,2026-01-01,0.57,Y,FREQUENT_LATE,15 late arrivals this month,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0461,attendance_monthly_features,AF-06720,EMP-0640,2025-09-01,0.57,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0462,attendance_monthly_features,AF-04863,EMP-0510,2026-02-01,0.569,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0463,attendance_monthly_features,AF-07337,EMP-0743,2026-09-01,0.569,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0464,attendance_monthly_features,AF-05153,EMP-0533,2025-12-01,0.568,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0465,attendance_monthly_features,AF-03954,EMP-0429,2025-12-01,0.567,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0466,attendance_monthly_features,AF-04080,EMP-0438,2025-09-01,0.567,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0467,attendance_monthly_features,AF-05284,EMP-0543,2025-11-01,0.567,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0468,attendance_monthly_features,AF-06693,EMP-0638,2025-08-01,0.567,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0469,attendance_monthly_features,AF-01010,EMP-0111,2026-07-01,0.565,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0470,attendance_monthly_features,AF-05100,EMP-0529,2026-05-01,0.565,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0471,attendance_monthly_features,AF-06733,EMP-0641,2025-09-01,0.564,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0472,attendance_monthly_features,AF-00132,EMP-0016,2026-02-01,0.563,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0473,attendance_monthly_features,AF-03530,EMP-0396,2026-06-01,0.563,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0474,attendance_monthly_features,AF-05410,EMP-0550,2026-06-01,0.563,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0475,attendance_monthly_features,AF-00527,EMP-0059,2025-08-01,0.561,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0476,attendance_monthly_features,AF-01293,EMP-0142,2026-05-01,0.56,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0477,attendance_monthly_features,AF-05276,EMP-0542,2025-08-01,0.56,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0478,attendance_monthly_features,AF-00719,EMP-0085,2026-06-01,0.557,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0479,attendance_monthly_features,AF-05103,EMP-0529,2026-08-01,0.557,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0480,attendance_monthly_features,AF-06604,EMP-0630,2026-05-01,0.557,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0481,attendance_monthly_features,AF-06904,EMP-0655,2026-07-01,0.557,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0482,attendance_monthly_features,AF-00845,EMP-0095,2026-06-01,0.556,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0483,attendance_monthly_features,AF-04628,EMP-0485,2026-06-01,0.556,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0484,attendance_monthly_features,AF-06986,EMP-0664,2025-12-01,0.556,Y,PATTERN_SHIFT,Attendance pattern differs sharply from other employees,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0485,attendance_monthly_features,AF-04346,EMP-0461,2026-03-01,0.512,Y,IMPOSSIBLE_HOURS,Average day of 17.1 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0486,attendance_monthly_features,AF-05723,EMP-0573,2026-07-01,0.496,Y,IMPOSSIBLE_HOURS,Average day of 16.6 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0487,attendance_monthly_features,AF-00682,EMP-0077,2026-05-01,0.468,Y,IMPOSSIBLE_HOURS,Average day of 17.6 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0488,attendance_monthly_features,AF-05090,EMP-0529,2025-07-01,0.444,Y,IMPOSSIBLE_HOURS,Average day of 18.3 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0489,attendance_monthly_features,AF-05499,EMP-0557,2025-07-01,0.436,Y,IMPOSSIBLE_HOURS,Average day of 17.8 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0490,attendance_monthly_features,AF-01788,EMP-0207,2025-05-01,0.425,Y,IMPOSSIBLE_HOURS,Average day of 16.7 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0491,attendance_monthly_features,AF-03394,EMP-0377,2025-07-01,0.409,Y,IMPOSSIBLE_HOURS,Average day of 18.2 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0492,attendance_monthly_features,AF-01525,EMP-0174,2025-10-01,0.381,Y,IMPOSSIBLE_HOURS,Average day of 18.3 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0493,attendance_monthly_features,AF-03346,EMP-0374,2026-01-01,0.375,Y,IMPOSSIBLE_HOURS,Average day of 18.9 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0494,attendance_monthly_features,AF-04096,EMP-0441,2025-07-01,0.375,Y,IMPOSSIBLE_HOURS,Average day of 18.4 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0495,attendance_monthly_features,AF-01427,EMP-0155,2025-09-01,0.365,Y,IMPOSSIBLE_HOURS,Average day of 14.6 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0496,attendance_monthly_features,AF-05510,EMP-0557,2026-06-01,0.348,Y,IMPOSSIBLE_HOURS,Average day of 17.5 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0497,attendance_monthly_features,AF-03910,EMP-0426,2026-04-01,0.314,Y,IMPOSSIBLE_HOURS,Average day of 15.3 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0498,attendance_monthly_features,AF-02881,EMP-0328,2025-07-01,0.305,Y,IMPOSSIBLE_HOURS,Average day of 17.1 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0499,attendance_monthly_features,AF-02060,EMP-0244,2026-05-01,0.301,Y,IMPOSSIBLE_HOURS,Average day of 17.4 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0500,attendance_monthly_features,AF-04879,EMP-0512,2025-08-01,0.295,Y,IMPOSSIBLE_HOURS,Average day of 17.4 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0501,attendance_monthly_features,AF-02469,EMP-0285,2026-04-01,0.293,Y,IMPOSSIBLE_HOURS,Average day of 14.7 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0502,attendance_monthly_features,AF-00372,EMP-0046,2025-06-01,0.292,Y,IMPOSSIBLE_HOURS,Average day of 16.4 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0503,attendance_monthly_features,AF-04958,EMP-0517,2025-09-01,0.291,Y,IMPOSSIBLE_HOURS,Average day of 14.7 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0504,attendance_monthly_features,AF-04235,EMP-0453,2025-09-01,0.288,Y,IMPOSSIBLE_HOURS,Average day of 17.3 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0505,attendance_monthly_features,AF-06658,EMP-0635,2026-03-01,0.288,Y,IMPOSSIBLE_HOURS,Average day of 16.0 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0506,attendance_monthly_features,AF-03659,EMP-0405,2026-09-01,0.287,Y,IMPOSSIBLE_HOURS,Average day of 15.1 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0507,attendance_monthly_features,AF-02483,EMP-0286,2025-12-01,0.279,Y,IMPOSSIBLE_HOURS,Average day of 18.4 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0508,attendance_monthly_features,AF-02162,EMP-0250,2026-08-01,0.267,Y,IMPOSSIBLE_HOURS,Average day of 18.9 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0509,attendance_monthly_features,AF-04864,EMP-0510,2026-03-01,0.267,Y,IMPOSSIBLE_HOURS,Average day of 16.3 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0510,attendance_monthly_features,AF-00415,EMP-0048,2026-01-01,0.263,Y,IMPOSSIBLE_HOURS,Average day of 18.5 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0511,attendance_monthly_features,AF-00275,EMP-0034,2026-01-01,0.247,Y,IMPOSSIBLE_HOURS,Average day of 17.5 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0512,attendance_monthly_features,AF-00389,EMP-0047,2025-05-01,0.246,Y,IMPOSSIBLE_HOURS,Average day of 14.6 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0513,attendance_monthly_features,AF-06090,EMP-0595,2026-05-01,0.241,Y,IMPOSSIBLE_HOURS,Average day of 14.9 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0514,attendance_monthly_features,AF-02672,EMP-0306,2026-03-01,0.236,Y,IMPOSSIBLE_HOURS,Average day of 17.4 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0515,attendance_monthly_features,AF-05317,EMP-0545,2025-08-01,0.236,Y,IMPOSSIBLE_HOURS,Average day of 15.0 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0516,attendance_monthly_features,AF-06099,EMP-0596,2025-08-01,0.236,Y,IMPOSSIBLE_HOURS,Average day of 15.6 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0517,attendance_monthly_features,AF-00148,EMP-0019,2025-12-01,0.233,Y,IMPOSSIBLE_HOURS,Average day of 15.2 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0518,attendance_monthly_features,AF-00396,EMP-0047,2025-12-01,0.23,Y,IMPOSSIBLE_HOURS,Average day of 15.1 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
+AN-0519,attendance_monthly_features,AF-00181,EMP-0026,2025-09-01,0.223,Y,IMPOSSIBLE_HOURS,Average day of 14.8 hours is not possible,,iforest-rules-attendance-0.1,2026-10-27 17:41:15
