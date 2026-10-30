@@ -1,4 +1,4 @@
-﻿"""CortexHR API. Run from 05_Starter/api_skeleton:  uvicorn app.main:app --reload   then open /docs"""
+"""CortexHR API. Run from 05_Starter/api_skeleton:  uvicorn app.main:app --reload   then open /docs"""
 from pathlib import Path
 
 import joblib
@@ -6,6 +6,7 @@ import pandas as pd
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
+from models.chat_logic import ChatBot
 from models.reasons import attendance_reason, payroll_features, payroll_reason
 
 MODEL_DIR = Path(__file__).resolve().parent.parent / "models"
@@ -19,6 +20,7 @@ def load_models():
 
 
 MODELS = load_models()  # runs once, when the app starts, not on every request
+CHAT = ChatBot(MODEL_DIR / "chat_bundle.joblib")  # also loaded once
 
 app = FastAPI(title="CortexHR API", version="0.2.0")
 
@@ -68,7 +70,9 @@ class PayrollBatchIn(BaseModel):
 
 
 class ChatIn(BaseModel):
-    message: str; session_id: str; user_role: str = "EMPLOYEE"
+    message: str = Field(min_length=1, max_length=500)
+    session_id: str = Field(min_length=1, max_length=100)
+    user_role: str = "EMPLOYEE"
 
 
 class ChatOut(BaseModel):
@@ -129,4 +133,6 @@ def attrition(employee_id: str): raise HTTPException(501, "CX-14: load your save
 
 
 @app.post("/v1/chat", response_model=ChatOut)
-def chat(msg: ChatIn): raise HTTPException(501, "CX-10: classify intent, fill slots, call the mock services")
+def chat(msg: ChatIn):
+    r = CHAT.reply(msg.message)
+    return ChatOut(intent=r["intent"], reply=r["reply"], slots={})

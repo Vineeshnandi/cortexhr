@@ -47,3 +47,13 @@ anomaly-attendance-v1 and anomaly-payroll-v1. Every result carries its model_ver
 - When a rule flags a row, anomaly_score can be low (the model does not find it unusual), so score and flag can disagree.
 - Money at risk is my estimate from the payslip columns, not an exact amount.
 - Only load .joblib files you made yourself: loading one can run code.
+
+## Chat endpoint (Task 9)
+    curl.exe -s -X POST http://127.0.0.1:8000/v1/chat -H "Content-Type: application/json" --data "@examples/chat_faq.json"
+    curl.exe -s -X POST http://127.0.0.1:8000/v1/chat -H "Content-Type: application/json" --data "@examples/chat_personal.json"
+    curl.exe -s -X POST http://127.0.0.1:8000/v1/chat -H "Content-Type: application/json" --data "@examples/chat_unsure.json"
+    curl.exe -s -w "\nHTTP %{http_code}\n" -X POST http://127.0.0.1:8000/v1/chat -H "Content-Type: application/json" --data "@examples/chat_bad_input.json"
+
+The bot (chat-intent-v1) cleans the text, matches near-identical FAQ questions directly, otherwise classifies the intent with TF-IDF and logistic regression, and answers only when confidence is at least 0.7. Below that it says it is not sure and gives the HR contact. Personal questions (leave balance, manager) are not answered until Task 10 adds names, dates and permissions.
+
+Limits: test accuracy 0.795 on the first version; many natural-wording questions get "not sure"; chitchat and out_of_scope can be mixed up. The message is limited to 500 characters.
