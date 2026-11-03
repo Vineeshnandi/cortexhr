@@ -1,0 +1,6 @@
+model,ROC-AUC mean,ROC-AUC sd,PR-AUC mean
+Benchmark: Logistic Regression,0.713,0.01,0.332
+Benchmark: Random Forest,0.715,0.018,0.336
+My baseline: Logistic Regression,0.696,0.037,0.307
+v2 default LightGBM,0.716,0.022,0.348
+v2 tuned LightGBM (nested CV),0.728,0.027,0.352
