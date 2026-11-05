@@ -1,0 +1,27 @@
+{
+  "version": "paybands-v1",
+  "features": [
+    "role_id",
+    "department_id",
+    "work_location",
+    "highest_education",
+    "job_level",
+    "log_band_mid",
+    "prior_experience_years",
+    "skills_count",
+    "market_index"
+  ],
+  "excluded": [
+    "career_gap_months",
+    "gender",
+    "age",
+    "hire_id",
+    "hire_date",
+    "hire_year",
+    "source"
+  ],
+  "band": "low = x0.898, high = x1.112 of the model mid, from the 10th and 90th percentile of out-of-fold log error",
+  "cv_mae_rs": 54581,
+  "cv_r2": 0.982,
+  "folds": "KFold(5, shuffle=True, random_state=42)"
+}
