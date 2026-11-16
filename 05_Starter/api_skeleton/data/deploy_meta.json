@@ -1,0 +1,7 @@
+{
+  "attrition_band_cuts": {
+    "high": 0.189,
+    "medium": 0.132
+  },
+  "default_market_index": 1.0107
+}

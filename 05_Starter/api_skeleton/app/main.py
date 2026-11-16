@@ -3,11 +3,17 @@ from pathlib import Path
 
 import joblib
 import pandas as pd
-from fastapi import FastAPI, HTTPException
+import hmac, logging, os, time
+from dotenv import load_dotenv
+from fastapi import Depends, FastAPI, HTTPException, Request
+from fastapi.security import APIKeyHeader
+
+load_dotenv()  # local development only: reads a .env file if there is one
 from pydantic import BaseModel, Field
 
 from models.chat_logic import ChatBot
 from models.reasons import attendance_reason, payroll_features, payroll_reason
+from app.more_models import VERSIONS as MORE_VERSIONS, router as more_router
 
 MODEL_DIR = Path(__file__).resolve().parent.parent / "models"
 
@@ -22,7 +28,31 @@ def load_models():
 MODELS = load_models()  # runs once, when the app starts, not on every request
 CHAT = ChatBot(MODEL_DIR / "chat_bundle.joblib")  # also loaded once
 
-app = FastAPI(title="CortexHR API", version="0.2.0")
+logging.basicConfig(level=os.environ.get("LOG_LEVEL", "INFO"), format="%(asctime)s %(levelname)s %(message)s")
+log = logging.getLogger("cortexhr")
+STARTED = time.time()
+api_key_header = APIKeyHeader(name="X-API-Key", auto_error=False)
+
+
+def require_key(request: Request, key: str | None = Depends(api_key_header)):
+    expected = os.environ.get("CORTEXHR_API_KEY")  # set on the host, never in the repository
+    if expected and not request.url.path.endswith("/v1/health") and not hmac.compare_digest((key or "").encode(), expected.encode()):
+        raise HTTPException(401, "Missing or wrong X-API-Key")
+
+
+app = FastAPI(title="CortexHR API", version="1.0.0", dependencies=[Depends(require_key)])
+
+
+@app.middleware("http")
+async def log_requests(request: Request, call_next):
+    started = time.perf_counter()
+    try:
+        response = await call_next(request)
+    except Exception:
+        log.exception("unhandled error on %s %s", request.method, request.url.path)
+        raise
+    log.info("%s %s -> %s in %.0f ms", request.method, request.url.path, response.status_code, (time.perf_counter() - started) * 1000)
+    return response
 
 
 class RiskOut(BaseModel):
@@ -109,7 +139,10 @@ def score_payroll(row: PayrollIn) -> AnomalyOut:
 
 
 @app.get("/v1/health")
-def health(): return {"status": "ok", "service": "cortexhr"}
+def health():
+    return {"status": "ok", "service": "cortexhr", "api_version": app.version, "uptime_seconds": round(time.time() - STARTED),
+            "models": {"anomaly-attendance": MODELS["attendance"]["version"], "anomaly-payroll": MODELS["payroll"]["version"],
+                       "chat": "chat-intent-v1", **MORE_VERSIONS}}
 
 
 @app.post("/v1/anomaly/attendance", response_model=AnomalyOut)
@@ -128,11 +161,12 @@ def anomaly_attendance_batch(batch: AttendanceBatchIn): return [score_attendance
 def anomaly_payroll_batch(batch: PayrollBatchIn): return [score_payroll(r) for r in batch.items]
 
 
-@app.get("/v1/attrition/risk/{employee_id}", response_model=RiskOut)
-def attrition(employee_id: str): raise HTTPException(501, "CX-14: load your saved model and explain the score")
 
 
 @app.post("/v1/chat", response_model=ChatOut)
 def chat(msg: ChatIn):
     r = CHAT.reply(msg.message)
     return ChatOut(intent=r["intent"], reply=r["reply"], slots={})
+
+
+app.include_router(more_router)

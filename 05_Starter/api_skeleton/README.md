@@ -1,4 +1,4 @@
-﻿# CortexHR anomaly API (Task 8)
+﻿# CortexHR API (v1): attrition, anomaly, chatbot, resume ranking, pay bands, forecast
 
 Two saved detectors served through FastAPI. Models load once, when the app starts.
 
@@ -57,3 +57,48 @@ anomaly-attendance-v1 and anomaly-payroll-v1. Every result carries its model_ver
 The bot (chat-intent-v1) cleans the text, matches near-identical FAQ questions directly, otherwise classifies the intent with TF-IDF and logistic regression, and answers only when confidence is at least 0.7. Below that it says it is not sure and gives the HR contact. Personal questions (leave balance, manager) are not answered until Task 10 adds names, dates and permissions.
 
 Limits: test accuracy 0.795 on the first version; many natural-wording questions get "not sure"; chitchat and out_of_scope can be mixed up. The message is limited to 500 characters.
+
+## Endpoints (all under /v1)
+| Method and path | What it does | Model version |
+|---|---|---|
+| GET /v1/health | Service check, with the version of every model | n/a |
+| POST /v1/anomaly/attendance, /payroll | One row, returns the official 6 fields | anomaly-attendance-v1, anomaly-payroll-v1 |
+| POST /v1/anomaly/attendance/batch, /payroll/batch | 1 to 500 rows in one call | same |
+| POST /v1/chat | Chatbot reply (Task 9 bot: intents, FAQs, refuses other people's pay) | chat-intent-v1 |
+| GET /v1/attrition/risk/{employee_id} | Stored attrition-v2 report: score, band, 3 reasons, human-review note | attrition-v2 |
+| POST /v1/attrition/score | Live attrition-v2 score and band from employee features (no reasons) | attrition-v2 |
+| POST /v1/resume/rank | Rank resumes for a job (never uses name, gender, age or college tier) | rank-v1 |
+| POST /v1/paybands/recommend | Low, mid and high pay band for a role (a range, never one number) | paybands-v1 |
+| GET /v1/forecast/headcount | Saved 6-month forecast with an 80% interval | headcount-sarimax-events-v1 |
+
+Bad input returns 422, an unknown ID returns 404, and a missing or wrong API key returns 401 (health is always open).
+
+## Settings (environment variables, never in the repository)
+| Name | What it does |
+|---|---|
+| CORTEXHR_API_KEY | If set, every call except /v1/health must send it in the X-API-Key header |
+| LOG_LEVEL | INFO by default |
+| MODEL_DIR, DATA_DIR | Optional: where the models and data files are (default: next to the app) |
+| PYTHON_VERSION | Set on the host: 3.14.7, the same Python the models were saved with |
+
+See .env.example for the names. A real .env file is ignored by git.
+
+## Hosting options (checked November 2026)
+| Host | Memory (free) | Sleep behaviour | Build limit | Price |
+|---|---|---|---|---|
+| Render | 512 MB, 0.1 CPU | Sleeps after 15 min idle, about 1 min to wake | 500 build minutes a month | Free; $7 a month with no sleep |
+| Google Cloud Run | Set per service | Scales to zero, cold start 2 to 5 s | Needs a Dockerfile | Free allowance; needs a card; about $15 to $20 a month to keep one instance warm |
+| Hugging Face Spaces | 16 GB | Free hardware suspended after about 2 days | n/a | Docker Spaces need a paid plan |
+| Railway | 0.5 GB | Always on | n/a | $5 trial credit for 30 days, then about $1 of credit a month |
+| Fly.io | 256 MB | Always on | n/a | No free allowance; 2-hour trial |
+
+**My choice: Render free.** The whole app uses 199 MB with every model loaded (512 MB available), the free plan supports my Python version (3.14.7), it needs no card, and it deploys from GitHub. The cost is a wake-up of about one minute after 15 idle minutes. If real users relied on it, I would pay the $7 plan.
+
+## Smoke test
+    python smoke_test.py http://127.0.0.1:8000        (local)
+    python smoke_test.py https://YOUR-LIVE-ADDRESS    (live; set CORTEXHR_API_KEY first)
+
+It calls /v1/health and one real prediction for each model, and exits with an error if any check fails.
+
+## Live address
+(add it here after the deploy)

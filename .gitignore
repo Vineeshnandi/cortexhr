@@ -5,3 +5,7 @@
 04_Validation_Vault/
 .env
 .env
+
+*.log
+server.out
+app/main.py.bak
