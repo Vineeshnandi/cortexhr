@@ -1,0 +1,73 @@
+forecast_id,metric,department_id,forecast_month,forecast_value,lower_80,upper_80,method,trained_through,model_version
+FC-0001,headcount_end,ALL,2026-10-01,446.68,440.72,452.34,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0002,headcount_end,ALL,2026-11-01,451.12,443.76,458.88,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0003,headcount_end,ALL,2026-12-01,455.38,446.15,465.12,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0004,headcount_end,ALL,2027-01-01,459.61,449.38,473.34,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0005,headcount_end,ALL,2027-02-01,463.84,452.4,479.94,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0006,headcount_end,ALL,2027-03-01,465.08,452.39,482.75,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0007,headcount_end,D01,2026-10-01,168.37,166.77,171.97,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0008,headcount_end,D01,2026-11-01,170.11,166.86,175.69,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0009,headcount_end,D01,2026-12-01,171.83,169.99,178.96,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0010,headcount_end,D01,2027-01-01,173.55,170.47,179.59,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0011,headcount_end,D01,2027-02-01,175.27,171.7,184.63,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0012,headcount_end,D01,2027-03-01,174.75,170.29,187.76,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0013,headcount_end,D02,2026-10-01,26.28,25.98,27.01,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0014,headcount_end,D02,2026-11-01,26.57,25.39,28.37,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0015,headcount_end,D02,2026-12-01,26.85,25.41,28.97,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0016,headcount_end,D02,2027-01-01,27.13,25.87,29.34,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0017,headcount_end,D02,2027-02-01,27.42,26.6,30.31,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0018,headcount_end,D02,2027-03-01,27.84,26.4,30.61,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0019,headcount_end,D03,2026-10-01,52.36,51.1,53.8,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0020,headcount_end,D03,2026-11-01,52.74,49.67,54.48,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0021,headcount_end,D03,2026-12-01,53.12,49.55,55.23,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0022,headcount_end,D03,2027-01-01,53.49,49.66,56.31,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0023,headcount_end,D03,2027-02-01,53.87,48.91,57.07,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0024,headcount_end,D03,2027-03-01,54.58,48.92,58.63,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0025,headcount_end,D04,2026-10-01,46.21,44.96,47.76,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0026,headcount_end,D04,2026-11-01,46.44,45.08,49.57,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0027,headcount_end,D04,2026-12-01,46.68,45.13,49.25,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0028,headcount_end,D04,2027-01-01,46.92,44.92,50.69,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0029,headcount_end,D04,2027-02-01,47.15,44.62,52.37,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0030,headcount_end,D04,2027-03-01,47.7,45.24,52.99,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0031,headcount_end,D05,2026-10-01,12.99,12.02,13.82,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0032,headcount_end,D05,2026-11-01,12.97,11.56,13.64,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0033,headcount_end,D05,2026-12-01,12.96,11.92,14.34,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0034,headcount_end,D05,2027-01-01,12.95,11.41,13.82,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0035,headcount_end,D05,2027-02-01,12.94,10.65,13.83,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0036,headcount_end,D05,2027-03-01,13.31,10.61,15.06,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0037,headcount_end,D06,2026-10-01,59.74,58.19,61.06,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0038,headcount_end,D06,2026-11-01,60.41,56.93,62.95,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0039,headcount_end,D06,2026-12-01,61.08,57.95,62.96,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0040,headcount_end,D06,2027-01-01,61.75,57.25,64.12,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0041,headcount_end,D06,2027-02-01,62.42,56.39,66.91,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0042,headcount_end,D06,2027-03-01,62.15,56.15,67.64,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0043,headcount_end,D07,2026-10-01,20.14,20.03,21.02,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0044,headcount_end,D07,2026-11-01,20.31,19.56,21.07,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0045,headcount_end,D07,2026-12-01,20.48,19.33,21.22,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0046,headcount_end,D07,2027-01-01,20.64,19.44,22.12,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0047,headcount_end,D07,2027-02-01,20.81,19.32,21.88,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0048,headcount_end,D07,2027-03-01,21.38,19.78,23.22,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0049,headcount_end,D08,2026-10-01,17.17,16.59,18.3,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0050,headcount_end,D08,2026-11-01,17.39,15.92,18.73,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0051,headcount_end,D08,2026-12-01,17.61,15.47,19.46,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0052,headcount_end,D08,2027-01-01,17.83,16.62,20.08,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0053,headcount_end,D08,2027-02-01,18.05,15.87,20.11,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0054,headcount_end,D08,2027-03-01,17.91,15.01,21.06,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0055,headcount_end,D09,2026-10-01,29.29,27.88,30.03,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0056,headcount_end,D09,2026-11-01,29.59,27.87,30.44,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0057,headcount_end,D09,2026-12-01,29.89,27.81,31.55,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0058,headcount_end,D09,2027-01-01,30.19,26.92,32.2,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0059,headcount_end,D09,2027-02-01,30.49,26.99,30.93,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0060,headcount_end,D09,2027-03-01,29.92,25.5,31.64,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0061,headcount_end,D10,2026-10-01,11.1,10.17,11.5,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0062,headcount_end,D10,2026-11-01,11.2,9.93,12.43,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0063,headcount_end,D10,2026-12-01,11.3,9.92,12.44,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0064,headcount_end,D10,2027-01-01,11.4,10.0,12.35,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0065,headcount_end,D10,2027-02-01,11.5,9.87,12.4,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0066,headcount_end,D10,2027-03-01,11.51,9.75,12.35,SARIMAX on monthly net change with event inputs,2026-09,headcount-sarimax-events-v1
+FC-0067,attrition_rate_monthly_pct,ALL,2026-10-01,1.17,0.38,1.91,average of the last 12 months,2026-09,attrition-rate-baseline-v1
+FC-0068,attrition_rate_monthly_pct,ALL,2026-11-01,1.17,0.4,1.89,average of the last 12 months,2026-09,attrition-rate-baseline-v1
+FC-0069,attrition_rate_monthly_pct,ALL,2026-12-01,1.17,0.35,1.82,average of the last 12 months,2026-09,attrition-rate-baseline-v1
+FC-0070,attrition_rate_monthly_pct,ALL,2027-01-01,1.17,0.36,1.71,average of the last 12 months,2026-09,attrition-rate-baseline-v1
+FC-0071,attrition_rate_monthly_pct,ALL,2027-02-01,1.17,0.35,1.71,average of the last 12 months,2026-09,attrition-rate-baseline-v1
+FC-0072,attrition_rate_monthly_pct,ALL,2027-03-01,1.17,0.34,1.72,average of the last 12 months,2026-09,attrition-rate-baseline-v1
