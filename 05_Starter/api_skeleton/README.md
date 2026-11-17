@@ -101,4 +101,4 @@ See .env.example for the names. A real .env file is ignored by git.
 It calls /v1/health and one real prediction for each model, and exits with an error if any check fails.
 
 ## Live address
-(add it here after the deploy)
+https://<your-address>.onrender.com   (health: /v1/health, docs: /docs; calls need the X-API-Key header)
