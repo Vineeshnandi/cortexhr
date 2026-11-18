@@ -1,0 +1,21 @@
+CORTEXHR MONITOR   2026-11-18T06:07:09Z
+OVERALL STATUS: ALERT
+
+1. FEATURE DRIFT (PSI)  -> ALERT   [OK < 0.1, WATCH to 0.25, ALERT above]
+                    feature    psi verdict  train_mean  score_mean  missing_train  missing_score
+              tenure_months 0.2086   WATCH      37.776      42.977          0.000          0.000
+                 comp_ratio 0.1038   WATCH       1.033       1.008          0.000          0.000
+      last_engagement_score 0.0627      OK       3.442       3.521          0.221          0.170
+               wfh_share_3m 0.1058   WATCH       0.379       0.385          0.000          0.000
+        manager_changes_12m 0.0009      OK       0.310       0.340          0.000          0.000
+months_since_last_promotion 7.0272   ALERT      26.237      21.541          0.611          0.914
+         attendance_rate_3m 1.4670   ALERT       0.910       0.945          0.000          0.000
+    last_performance_rating 0.0084      OK       3.320       3.423          0.076          0.226
+
+2. TWIN-RESUME GAP  -> OK
+   25 pairs x 10 jobs | largest score gap 0.0 | pairs with any gap 0 | largest rank gap 0
+
+3. PAY GAP (career gap)  -> OK
+   hires of 2026 (258 rows) | group means {'has a career gap': 1.009, 'no gap': 1.0088} | sizes {'no gap': 213, 'has a career gap': 45} | largest gap 0.0002
+
+RESULT: ALERT

@@ -169,7 +169,7 @@ def chat(msg: ChatIn):
     return ChatOut(intent=r["intent"], reply=r["reply"], slots={})
 
 
-MON_FILE = Path(__file__).resolve().parent.parent / "monitoring" / "latest.json"
+MON_FILE = Path(__file__).resolve().parent.parent / "data" / "monitoring_latest.json"
 
 
 @app.get("/v1/monitoring")
