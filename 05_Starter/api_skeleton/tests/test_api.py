@@ -1,8 +1,9 @@
-﻿from fastapi.testclient import TestClient
+import os
+from fastapi.testclient import TestClient
 
 from app.main import app
 
-client = TestClient(app)
+client = TestClient(app, headers={"X-API-Key": os.environ["CORTEXHR_API_KEY"]})
 
 OFFICIAL = {"anomaly_score", "flagged", "reason_code", "reason_text", "money_at_risk", "model_version"}
 

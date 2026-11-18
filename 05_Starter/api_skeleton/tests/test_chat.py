@@ -1,8 +1,9 @@
-﻿from fastapi.testclient import TestClient
+import os
+from fastapi.testclient import TestClient
 
 from app.main import app
 
-client = TestClient(app)
+client = TestClient(app, headers={"X-API-Key": os.environ["CORTEXHR_API_KEY"]})
 
 
 def chat(message, session="s1"):
