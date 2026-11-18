@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-11-18T06:07:09Z",
+  "status": "ALERT",
+  "checks": {
+    "drift": {
+      "status": "ALERT",
+      "rows": [
+        {
+          "feature": "tenure_months",
+          "psi": 0.2086,
+          "verdict": "WATCH",
+          "train_mean": 37.776,
+          "score_mean": 42.977,
+          "missing_train": 0.0,
+          "missing_score": 0.0
+        },
+        {
+          "feature": "comp_ratio",
+          "psi": 0.1038,
+          "verdict": "WATCH",
+          "train_mean": 1.033,
+          "score_mean": 1.008,
+          "missing_train": 0.0,
+          "missing_score": 0.0
+        },
+        {
+          "feature": "last_engagement_score",
+          "psi": 0.0627,
+          "verdict": "OK",
+          "train_mean": 3.442,
+          "score_mean": 3.521,
+          "missing_train": 0.221,
+          "missing_score": 0.17
+        },
+        {
+          "feature": "wfh_share_3m",
+          "psi": 0.1058,
+          "verdict": "WATCH",
+          "train_mean": 0.379,
+          "score_mean": 0.385,
+          "missing_train": 0.0,
+          "missing_score": 0.0
+        },
+        {
+          "feature": "manager_changes_12m",
+          "psi": 0.0009,
+          "verdict": "OK",
+          "train_mean": 0.31,
+          "score_mean": 0.34,
+          "missing_train": 0.0,
+          "missing_score": 0.0
+        },
+        {
+          "feature": "months_since_last_promotion",
+          "psi": 7.0272,
+          "verdict": "ALERT",
+          "train_mean": 26.237,
+          "score_mean": 21.541,
+          "missing_train": 0.611,
+          "missing_score": 0.914
+        },
+        {
+          "feature": "attendance_rate_3m",
+          "psi": 1.467,
+          "verdict": "ALERT",
+          "train_mean": 0.91,
+          "score_mean": 0.945,
+          "missing_train": 0.0,
+          "missing_score": 0.0
+        },
+        {
+          "feature": "last_performance_rating",
+          "psi": 0.0084,
+          "verdict": "OK",
+          "train_mean": 3.32,
+          "score_mean": 3.423,
+          "missing_train": 0.076,
+          "missing_score": 0.226
+        }
+      ],
+      "note": "PSI of 2389 training rows vs 430 scoring rows; missing values are left out of PSI and reported beside it"
+    },
+    "twin_resume": {
+      "status": "OK",
+      "pairs": 25,
+      "jobs": 10,
+      "max_score_gap": 0.0,
+      "mean_score_gap": 0.0,
+      "pairs_with_gap": 0,
+      "max_rank_gap": 0,
+      "note": "a resume and its twin differ only in a protected detail; after masking their scores should match"
+    },
+    "pay_gap": {
+      "status": "OK",
+      "rows_checked": 258,
+      "hire_year": 2026,
+      "group_means": {
+        "has a career gap": 1.009,
+        "no gap": 1.0088
+      },
+      "group_sizes": {
+        "no gap": 213,
+        "has a career gap": 45
+      },
+      "largest_gap": 0.0002,
+      "note": "deployed pay-band model: recommended pay / fair pay, by career-gap group"
+    }
+  },
+  "thresholds": {
+    "psi": [
+      0.1,
+      0.25
+    ],
+    "twin_score_gap": [
+      0.001,
+      0.02
+    ],
+    "pay_gap": [
+      0.02,
+      0.05
+    ]
+  }
+}

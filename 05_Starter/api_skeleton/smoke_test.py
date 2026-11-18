@@ -50,6 +50,7 @@ check("POST", "/v1/resume/rank", ex("rank.json"),
 check("POST", "/v1/paybands/recommend", ex("paybands.json"), test=lambda d: 0 < d["low"] < d["mid"] < d["high"])
 check("GET", "/v1/forecast/headcount?department_id=ALL&metric=headcount_end",
       test=lambda d: len(d) == 6 and all(r["lower_80"] <= r["forecast_value"] <= r["upper_80"] for r in d))
+check("GET", "/v1/monitoring", test=lambda d: d["status"] in ("OK", "WATCH", "ALERT") and "drift" in d and "twin_resumes" in d)
 check("POST", "/v1/anomaly/attendance", ex("attendance_bad_input.json"), expect=422)
 check("GET", "/v1/attrition/risk/EMP-9999", expect=404)
 if KEY: check("POST", "/v1/anomaly/attendance", ex("attendance_impossible.json"), expect=401, key=False)

@@ -140,3 +140,12 @@ def forecast(department_id: str = Query("ALL", max_length=10),
 
 VERSIONS = {"attrition": ATTR["meta"]["version"], "paybands": PAY["meta"]["version"], "resume-rank": "rank-v1",
             "forecast": " / ".join(sorted(FC.model_version.unique()))}
+
+
+# ---------- monitoring (written by monitor.py on a schedule) ----------
+@router.get("/monitoring")
+def monitoring():
+    f = DATA_DIR / "monitoring_latest.json"
+    if not f.exists():
+        raise HTTPException(404, "No monitoring result yet: monitor.py has not run")
+    return json.loads(f.read_text())

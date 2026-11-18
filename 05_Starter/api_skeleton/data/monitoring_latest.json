@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-11-18T05:33:44+00:00",
+  "status": "ALERT",
+  "thresholds": {
+    "psi_watch": 0.1,
+    "psi_alert": 0.25,
+    "missing_watch": 0.05,
+    "missing_alert": 0.1,
+    "twin_watch": 0.001,
+    "twin_alert": 0.01,
+    "pay_watch": 0.01,
+    "pay_alert": 0.02
+  },
+  "drift": {
+    "status": "ALERT",
+    "reference": "attrition_dataset (2021-01 to 2025-09)",
+    "now": "attrition_scoring_2026 (2026-09-30)",
+    "rows_reference": 2389,
+    "rows_now": 430,
+    "features": [
+      {
+        "feature": "last_engagement_score",
+        "psi": 0.063,
+        "verdict": "OK",
+        "psi_same_date_snapshot": 0.093,
+        "verdict_same_date": "OK",
+        "missing_before": 0.221,
+        "missing_now": 0.17,
+        "missing_verdict": "WATCH"
+      },
+      {
+        "feature": "months_since_last_raise",
+        "psi": 3.835,
+        "verdict": "ALERT",
+        "psi_same_date_snapshot": 0.012,
+        "verdict_same_date": "OK",
+        "missing_before": 0.0,
+        "missing_now": 0.0,
+        "missing_verdict": "OK"
+      },
+      {
+        "feature": "manager_changes_12m",
+        "psi": 0.001,
+        "verdict": "OK",
+        "psi_same_date_snapshot": 0.037,
+        "verdict_same_date": "OK",
+        "missing_before": 0.0,
+        "missing_now": 0.0,
+        "missing_verdict": "OK"
+      },
+      {
+        "feature": "tenure_months",
+        "psi": 0.209,
+        "verdict": "WATCH",
+        "psi_same_date_snapshot": 0.12,
+        "verdict_same_date": "WATCH",
+        "missing_before": 0.0,
+        "missing_now": 0.0,
+        "missing_verdict": "OK"
+      },
+      {
+        "feature": "wfh_share_3m",
+        "psi": 0.106,
+        "verdict": "WATCH",
+        "psi_same_date_snapshot": 0.389,
+        "verdict_same_date": "ALERT",
+        "missing_before": 0.0,
+        "missing_now": 0.0,
+        "missing_verdict": "OK"
+      },
+      {
+        "feature": "comp_ratio",
+        "psi": 0.104,
+        "verdict": "WATCH",
+        "psi_same_date_snapshot": 0.052,
+        "verdict_same_date": "OK",
+        "missing_before": 0.0,
+        "missing_now": 0.0,
+        "missing_verdict": "OK"
+      },
+      {
+        "feature": "last_performance_rating",
+        "psi": 0.008,
+        "verdict": "OK",
+        "psi_same_date_snapshot": 0.004,
+        "verdict_same_date": "OK",
+        "missing_before": 0.076,
+        "missing_now": 0.226,
+        "missing_verdict": "ALERT"
+      },
+      {
+        "feature": "commute_distance_km",
+        "psi": 0.017,
+        "verdict": "OK",
+        "psi_same_date_snapshot": 0.014,
+        "verdict_same_date": "OK",
+        "missing_before": 0.023,
+        "missing_now": 0.0,
+        "missing_verdict": "OK"
+      }
+    ]
+  },
+  "twin_resumes": {
+    "status": "OK",
+    "pairs": 25,
+    "comparisons": 250,
+    "average_gap": 0.0,
+    "largest_gap": 0.0,
+    "pairs_with_gap_above_0_001": 0
+  },
+  "pay_gap": {
+    "status": "OK",
+    "model_version": "paybands-v1",
+    "model_gap_by_career_gap": 0.001,
+    "model_group_means": {
+      "has a career gap": 0.99,
+      "no gap": 0.989
+    },
+    "history_gap_by_career_gap": 0.0239,
+    "history_group_means": {
+      "has a career gap": 0.971,
+      "no gap": 0.995
+    },
+    "gender_check": "not run in the scheduled job: it needs the protected-attributes file, which is kept out of the repository. Run it by hand."
+  },
+  "note": "PSI says a distribution moved, not that a model is wrong. The monitor compares fixed files, so a repeated run gives the same result until the data changes."
+}

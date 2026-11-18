@@ -3,7 +3,7 @@ from pathlib import Path
 
 import joblib
 import pandas as pd
-import hmac, logging, os, time
+import hmac, json, logging, os, time
 from dotenv import load_dotenv
 from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.security import APIKeyHeader
@@ -167,6 +167,17 @@ def anomaly_payroll_batch(batch: PayrollBatchIn): return [score_payroll(r) for r
 def chat(msg: ChatIn):
     r = CHAT.reply(msg.message)
     return ChatOut(intent=r["intent"], reply=r["reply"], slots={})
+
+
+MON_FILE = Path(__file__).resolve().parent.parent / "monitoring" / "latest.json"
+
+
+@app.get("/v1/monitoring")
+def monitoring():
+    """Latest drift and fairness status, written by monitoring/monitor.py on a schedule."""
+    if not MON_FILE.exists():
+        raise HTTPException(404, "No monitoring report yet: the scheduled monitor has not run.")
+    return json.loads(MON_FILE.read_text(encoding="utf-8"))
 
 
 app.include_router(more_router)
