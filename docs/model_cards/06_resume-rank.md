@@ -33,4 +33,4 @@ Gender gap in average score (160 resumes, twins removed): 0.0067, not significan
 
 **Limits & risks:** Only 185 resumes and 10 jobs. Misses strong candidates who describe skills in different words (for example RES-0055 ranked 19th, humans scored 4). Can rank weak matches high on shared words. NDCG is high partly because the labels are partly skill-based. The twin test covers names and tier, not every kind of bias. Watch for score and rank gaps in the monitor.
 
-**Version & owner:** rank-v1 | 2026-11-20 | [your name]
+**Version & owner:** rank-v1 | 2026-11-20 | Vineesh Nandi

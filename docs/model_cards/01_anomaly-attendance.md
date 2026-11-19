@@ -21,4 +21,4 @@ By type: ABSENCE_STREAK 40/40, IMPOSSIBLE_HOURS 35/35, SUDDEN_DROP 30/30, ZERO_A
 
 **Limits & risks:** Misses short late-arrival spikes (3 of 30). Precision is 0.48, so about half the flags are false alarms and need human review. Flags describe a pattern in the data, not a reason (illness, leave and data-entry errors look the same). Watch for drift in attendance_rate_3m and in how many rows get flagged each month.
 
-**Version & owner:** anomaly-attendance-v1 | 2026-11-20 | [your name]
+**Version & owner:** anomaly-attendance-v1 | 2026-11-20 | Vineesh Nandi
