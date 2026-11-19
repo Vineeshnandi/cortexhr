@@ -23,4 +23,4 @@ Calibration: average predicted 0.149 vs true 0.146; Brier 0.111 (base rate alone
 
 **Limits & risks:** ROC-AUC 0.73 is a modest signal: many leavers are missed and many stayers are flagged. Reasons show what the model used, not why someone might leave. Monitoring currently shows ALERT: months_since_last_raise drift (PSI 3.835 vs history, likely a data-definition difference) and last_performance_rating missing share up from 0.076 to 0.226.
 
-**Version & owner:** attrition-v2 | 2026-11-20 | git checkout main
+**Version & owner:** attrition-v2 | 2026-11-20 | Vineesh Nandi
