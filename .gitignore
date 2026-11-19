@@ -9,3 +9,6 @@
 *.log
 server.out
 app/main.py.bak
+
+.streamlit/secrets.toml
+05_Starter/console/.streamlit/secrets.toml
