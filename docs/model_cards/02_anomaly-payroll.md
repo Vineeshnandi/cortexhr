@@ -22,4 +22,4 @@ By type (final recall): six types at 1.00; OVERTIME_SPIKE 0.67; MISSED_DEDUCTION
 
 **Limits & risks:** The model alone has precision 0.17, so it must not be used without the rules. Cannot find a missed provident-fund deduction. Flags are leads to check, not proof of error. Watch the share of flagged payslips each month and the ratio features' distribution.
 
-**Version & owner:** anomaly-payroll-v1 | 2026-11-20 | [your name]
+**Version & owner:** anomaly-payroll-v1 | 2026-11-20 | git checkout main

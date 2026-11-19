@@ -25,4 +25,4 @@ Attrition rate: average of last 12 months MAE 0.37 points, coverage 0.83 (same-m
 
 **Limits & risks:** Most event effects are not statistically significant. "Same month last year" beat SARIMAX in two of four windows (Apr to Sep 2025 and Apr to Sep 2026). Month-6 error is larger (MAE 11.57). Department forecasts plus the Executive Office differ from the company forecast by 2 to 3 people. Only 81 months of history; a new hiring event or policy change will not be predicted. Prophet was not available, so it was not compared. Watch the gap between forecast and actual each month.
 
-**Version & owner:** attrition-rate-baseline-v1 and headcount-sarimax-events-v1 | 2026-11-20 | [your name]
+**Version & owner:** attrition-rate-baseline-v1 and headcount-sarimax-events-v1 | 2026-11-20 | git checkout main

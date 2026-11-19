@@ -26,4 +26,4 @@ No ROC-AUC or PR-AUC: multi-class intent task.
 
 **Limits & risks:** Honest accuracy is about 0.80, not 0.99. Known failures: "how many casual leaves do I have left" is read as a policy question, and the follow-up "and sick leave?" is not understood; "tell me a joke" is treated as out of scope. Slang and new topics fall to "not sure". Watch the share of "not sure" answers and review them regularly.
 
-**Version & owner:** chat-intent-v1 | 2026-11-20 | [your name]
+**Version & owner:** chat-intent-v1 | 2026-11-20 | git checkout main

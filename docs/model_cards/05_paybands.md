@@ -30,4 +30,4 @@ Shuffle tests: model career-gap p = 0.37 to 0.38, gender p = 0.36 to 0.59 (no si
 
 **Limits & risks:** Because history under-paid people with career gaps, the model recommends Rs 17,470 more on average (about 2.2%) than history paid them. That is the intended fix, but it must be explained to HR. Women are far more often in the career-gap group (24% vs 5% of men), so removing the column alone could still carry indirect effects; the live pay-gap monitor (gap 0.0002) guards this. Past offers were not always inside the band (80%). Watch market_index and band changes.
 
-**Version & owner:** paybands-v1 | 2026-11-20 | [your name]
+**Version & owner:** paybands-v1 | 2026-11-20 | git checkout main
