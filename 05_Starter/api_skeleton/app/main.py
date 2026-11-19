@@ -7,6 +7,7 @@ import hmac, json, logging, os, time
 from dotenv import load_dotenv
 from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.security import APIKeyHeader
+from fastapi.staticfiles import StaticFiles
 
 load_dotenv()  # local development only: reads a .env file if there is one
 from pydantic import BaseModel, Field
@@ -181,3 +182,4 @@ def monitoring():
 
 
 app.include_router(more_router)
+app.mount("/ui", StaticFiles(directory=Path(__file__).parent / "static", html=True), name="ui")

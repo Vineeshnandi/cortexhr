@@ -3,7 +3,9 @@ import json, os, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
 BASE = (sys.argv[1] if len(sys.argv) > 1 else "http://localhost:8000").rstrip("/")
-KEY = os.environ.get("CORTEXHR_API_KEY")
+KEY = (os.environ.get("CORTEXHR_API_KEY") or "").strip() or None
+if KEY and any(c.isspace() for c in KEY):
+    sys.exit("CORTEXHR_API_KEY contains spaces or line breaks: it is not a key. Set it again.")
 EX = Path(__file__).resolve().parent / "examples"
 ex = lambda n: json.loads((EX / n).read_text())
 results = []
@@ -42,7 +44,7 @@ check("POST", "/v1/anomaly/payroll", ex("payroll_negative_net.json"), test=lambd
 check("POST", "/v1/chat", ex("chat_faq.json"), test=lambda d: d["reply"] and d["intent"])
 stored = check("GET", "/v1/attrition/risk/EMP-0002", test=lambda d: d["top_reason_1"] and "human review" in d["model_note"])
 live = check("POST", "/v1/attrition/score", ex("attrition_score.json"), test=lambda d: 0 <= d["risk_score_12m"] <= 1 and d["risk_band"] in ("Low", "Medium", "High"))
-if isinstance(stored, dict) and isinstance(live, dict):
+if isinstance(stored, dict) and isinstance(live, dict) and "risk_score_12m" in stored and "risk_score_12m" in live:
     ok = abs(stored["risk_score_12m"] - live["risk_score_12m"]) <= 0.002
     results.append(ok); print(f"{'PASS' if ok else 'FAIL'}  live attrition score matches the stored report: {live['risk_score_12m']} vs {stored['risk_score_12m']}")
 check("POST", "/v1/resume/rank", ex("rank.json"),
