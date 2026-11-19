@@ -102,3 +102,6 @@ It calls /v1/health and one real prediction for each model, and exits with an er
 
 ## Live address
 https://<your-address>.onrender.com   (health: /v1/health, docs: /docs; calls need the X-API-Key header)
+
+## Load test (Render free plan)
+100 simultaneous requests to /v1/paybands/recommend: all 200; median 6.9 s, slowest 7.1 s, about 14 requests a second. With 20 requests: median 2.0 s. Nothing failed; waiting time grew. Script: loadtest.py.

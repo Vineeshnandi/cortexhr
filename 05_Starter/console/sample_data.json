@@ -1,0 +1,372 @@
+{
+ "employees": [
+  {
+   "employee_id": "EMP-0599",
+   "band": "High"
+  },
+  {
+   "employee_id": "EMP-0466",
+   "band": "High"
+  },
+  {
+   "employee_id": "EMP-0403",
+   "band": "High"
+  },
+  {
+   "employee_id": "EMP-0745",
+   "band": "Medium"
+  },
+  {
+   "employee_id": "EMP-0382",
+   "band": "Medium"
+  },
+  {
+   "employee_id": "EMP-0344",
+   "band": "Low"
+  },
+  {
+   "employee_id": "EMP-0307",
+   "band": "Low"
+  }
+ ],
+ "jobs": [
+  {
+   "job_id": "J01",
+   "job_title": "Software Engineer"
+  },
+  {
+   "job_id": "J02",
+   "job_title": "Senior Software Engineer"
+  },
+  {
+   "job_id": "J03",
+   "job_title": "Data Analyst"
+  },
+  {
+   "job_id": "J04",
+   "job_title": "ML Engineer"
+  },
+  {
+   "job_id": "J05",
+   "job_title": "Product Manager"
+  },
+  {
+   "job_id": "J06",
+   "job_title": "Customer Support Executive"
+  },
+  {
+   "job_id": "J07",
+   "job_title": "HR Executive"
+  },
+  {
+   "job_id": "J08",
+   "job_title": "Accountant"
+  },
+  {
+   "job_id": "J09",
+   "job_title": "Account Executive"
+  },
+  {
+   "job_id": "J10",
+   "job_title": "Digital Marketing Executive"
+  }
+ ],
+ "departments": [
+  {
+   "department_id": "ALL",
+   "department_name": "Company total"
+  },
+  {
+   "department_id": "D01",
+   "department_name": "Engineering"
+  },
+  {
+   "department_id": "D02",
+   "department_name": "Product & Design"
+  },
+  {
+   "department_id": "D03",
+   "department_name": "Data & AI"
+  },
+  {
+   "department_id": "D04",
+   "department_name": "Sales"
+  },
+  {
+   "department_id": "D05",
+   "department_name": "Marketing"
+  },
+  {
+   "department_id": "D06",
+   "department_name": "Customer Support"
+  },
+  {
+   "department_id": "D07",
+   "department_name": "Human Resources"
+  },
+  {
+   "department_id": "D08",
+   "department_name": "Finance & Accounts"
+  },
+  {
+   "department_id": "D09",
+   "department_name": "Operations & IT"
+  },
+  {
+   "department_id": "D10",
+   "department_name": "Legal & Compliance"
+  }
+ ],
+ "resume_ids": [
+  "RES-0001",
+  "RES-0002",
+  "RES-0003",
+  "RES-0004",
+  "RES-0005",
+  "RES-0006",
+  "RES-0007",
+  "RES-0008",
+  "RES-0009",
+  "RES-0010",
+  "RES-0011",
+  "RES-0012",
+  "RES-0013",
+  "RES-0014",
+  "RES-0015",
+  "RES-0016",
+  "RES-0017",
+  "RES-0018",
+  "RES-0019",
+  "RES-0020",
+  "RES-0021",
+  "RES-0022",
+  "RES-0023",
+  "RES-0024",
+  "RES-0025",
+  "RES-0026",
+  "RES-0027",
+  "RES-0028",
+  "RES-0029",
+  "RES-0030",
+  "RES-0031",
+  "RES-0032",
+  "RES-0033",
+  "RES-0034",
+  "RES-0035",
+  "RES-0036",
+  "RES-0037",
+  "RES-0038",
+  "RES-0039",
+  "RES-0040",
+  "RES-0041",
+  "RES-0042",
+  "RES-0043",
+  "RES-0044",
+  "RES-0045",
+  "RES-0046",
+  "RES-0047",
+  "RES-0048",
+  "RES-0049",
+  "RES-0050",
+  "RES-0051",
+  "RES-0052",
+  "RES-0053",
+  "RES-0054",
+  "RES-0055",
+  "RES-0056",
+  "RES-0057",
+  "RES-0058",
+  "RES-0059",
+  "RES-0060",
+  "RES-0061",
+  "RES-0062",
+  "RES-0063",
+  "RES-0064",
+  "RES-0065",
+  "RES-0066",
+  "RES-0067",
+  "RES-0068",
+  "RES-0069",
+  "RES-0070",
+  "RES-0071",
+  "RES-0072",
+  "RES-0073",
+  "RES-0074",
+  "RES-0075",
+  "RES-0076",
+  "RES-0077",
+  "RES-0078",
+  "RES-0079",
+  "RES-0080",
+  "RES-0081",
+  "RES-0082",
+  "RES-0083",
+  "RES-0084",
+  "RES-0085",
+  "RES-0086",
+  "RES-0087",
+  "RES-0088",
+  "RES-0089",
+  "RES-0090",
+  "RES-0091",
+  "RES-0092",
+  "RES-0093",
+  "RES-0094",
+  "RES-0095",
+  "RES-0096",
+  "RES-0097",
+  "RES-0098",
+  "RES-0099",
+  "RES-0100",
+  "RES-0101",
+  "RES-0102",
+  "RES-0103",
+  "RES-0104",
+  "RES-0105",
+  "RES-0106",
+  "RES-0107",
+  "RES-0108",
+  "RES-0109",
+  "RES-0110",
+  "RES-0111",
+  "RES-0112",
+  "RES-0113",
+  "RES-0114",
+  "RES-0115",
+  "RES-0116",
+  "RES-0117",
+  "RES-0118",
+  "RES-0119",
+  "RES-0120",
+  "RES-0121",
+  "RES-0122",
+  "RES-0123",
+  "RES-0124",
+  "RES-0125",
+  "RES-0126",
+  "RES-0127",
+  "RES-0128",
+  "RES-0129",
+  "RES-0130",
+  "RES-0131",
+  "RES-0132",
+  "RES-0133",
+  "RES-0134",
+  "RES-0135",
+  "RES-0136",
+  "RES-0137",
+  "RES-0138",
+  "RES-0139",
+  "RES-0140",
+  "RES-0141",
+  "RES-0142",
+  "RES-0143",
+  "RES-0144",
+  "RES-0145",
+  "RES-0146",
+  "RES-0147",
+  "RES-0148",
+  "RES-0149",
+  "RES-0150",
+  "RES-0151",
+  "RES-0152",
+  "RES-0153",
+  "RES-0154",
+  "RES-0155",
+  "RES-0156",
+  "RES-0157",
+  "RES-0158",
+  "RES-0159",
+  "RES-0160",
+  "RES-0161",
+  "RES-0162",
+  "RES-0163",
+  "RES-0164",
+  "RES-0165",
+  "RES-0166",
+  "RES-0167",
+  "RES-0168",
+  "RES-0169",
+  "RES-0170",
+  "RES-0171",
+  "RES-0172",
+  "RES-0173",
+  "RES-0174",
+  "RES-0175",
+  "RES-0176",
+  "RES-0177",
+  "RES-0178",
+  "RES-0179",
+  "RES-0180",
+  "RES-0181",
+  "RES-0182",
+  "RES-0183",
+  "RES-0184",
+  "RES-0185"
+ ],
+ "default_resumes": [
+  "RES-0138",
+  "RES-0123",
+  "RES-0161",
+  "RES-0151",
+  "RES-0112",
+  "RES-0003",
+  "RES-0088",
+  "RES-0059"
+ ],
+ "attendance_examples": {
+  "Normal month": {
+   "employee_id": "EMP-0001",
+   "scheduled_days": 21,
+   "present_days": 20,
+   "wfh_days": 5,
+   "late_arrivals": 1,
+   "avg_hours_worked": 8.5,
+   "overtime_hours": 0
+  },
+  "Impossible: more days present than scheduled": {
+   "employee_id": "EMP-0001",
+   "scheduled_days": 20,
+   "present_days": 25,
+   "wfh_days": 0,
+   "late_arrivals": 0,
+   "avg_hours_worked": 8.5,
+   "overtime_hours": 0
+  }
+ },
+ "payroll_examples": {
+  "Normal payslip": {
+   "employee_id": "EMP-0002",
+   "monthly_fixed_gross": 40000.0,
+   "payable_days": 30.0,
+   "lop_days": 0.0,
+   "gross_pay": 40000.0,
+   "total_deductions": 5000.0,
+   "net_pay": 35000.0,
+   "pf_employee": 4800.0,
+   "professional_tax": 200.0,
+   "other_deductions": 0.0
+  },
+  "Deductions larger than pay": {
+   "employee_id": "EMP-0002",
+   "monthly_fixed_gross": 50000,
+   "payable_days": 30,
+   "lop_days": 0,
+   "gross_pay": 50000,
+   "total_deductions": 80000,
+   "net_pay": -30000
+  },
+  "Zero pay": {
+   "employee_id": "EMP-0003",
+   "monthly_fixed_gross": 40000.0,
+   "payable_days": 30,
+   "lop_days": 0,
+   "gross_pay": 0.0,
+   "total_deductions": 0.0,
+   "net_pay": 0.0,
+   "pf_employee": 0.0,
+   "professional_tax": 0.0,
+   "other_deductions": 0.0
+  }
+ }
+}
