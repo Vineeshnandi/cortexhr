@@ -25,3 +25,7 @@ Calibration: average predicted 0.149 vs true 0.146; Brier 0.111 (base rate alone
 
 **Version \& owner:** attrition-v2 | 2026-11-20 | Vineesh Nandi
 
+<<<<<<< HEAD
+=======
+**Version & owner:** attrition-v2 | 2026-11-20 | Vineesh Nandi
+>>>>>>> 0e05f539463600140f2ade009fe8cef4e54a97ce

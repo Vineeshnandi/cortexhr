@@ -1,4 +1,4 @@
-# Model Card: anomaly-attendance   (CX-20)
+﻿# Model Card: anomaly-attendance   (CX-20)
 
 **Purpose:** Flags employee-months with unusual attendance so HR can review them. **Not for:** disciplinary action, pay deduction or any decision about a person without a human checking the record.
 
@@ -10,7 +10,7 @@
 
 | Setting | Flagged | Caught of 150 | Precision | Recall |
 |---|---|---|---|---|
-| Isolation Forest only | 221 | not stated | 0.403 | 0.593 |
+| Starting baseline (anomaly_baselines file) | 221 | not stated | 0.403 | 0.593 |
 | Model + rules (final) | 256 | 123 | 0.48 | 0.82 |
 
 By type: ABSENCE_STREAK 40/40, IMPOSSIBLE_HOURS 35/35, SUDDEN_DROP 30/30, ZERO_ATTENDANCE 15/15, LATE_SPIKE 3/30. Top 25 flags: 0.60 real. No ROC-AUC or PR-AUC: this is an anomaly detector, not a classifier.
@@ -22,3 +22,4 @@ By type: ABSENCE_STREAK 40/40, IMPOSSIBLE_HOURS 35/35, SUDDEN_DROP 30/30, ZERO_A
 **Limits & risks:** Misses short late-arrival spikes (3 of 30). Precision is 0.48, so about half the flags are false alarms and need human review. Flags describe a pattern in the data, not a reason (illness, leave and data-entry errors look the same). Watch for drift in attendance_rate_3m and in how many rows get flagged each month.
 
 **Version & owner:** anomaly-attendance-v1 | 2026-11-20 | Vineesh Nandi
+

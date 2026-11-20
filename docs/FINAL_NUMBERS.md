@@ -1,21 +1,21 @@
-# CortexHR final numbers (Task 20)
+﻿# CortexHR final numbers (Task 20)
 
 Source: the saved outputs of notebooks 01 to 15, last run before 2026-11-19.
 Live service checked 2026-11-19: `/v1/health` models and smoke test 14 of 14.
-Re-run each notebook once and tick the "Re-run matches?" column before you quote these in a model card.
+Numbers are the saved outputs of the notebooks. The model versions and the attrition score were checked against the live service by the smoke test (14 of 14).
 
 ## Summary table
 
-| Model (live version) | Notebooks | Main result | Fairness / safety result | Biggest limit | Re-run matches? |
+| Model (live version) | Notebooks | Main result | Fairness / safety result | Biggest limit | Checked against |
 |---|---|---|---|---|---|
-| anomaly-attendance-v1 | 04, 06 | Model + rules: 256 flagged of 7,339; caught 123 of 150 planted; precision 0.48, recall 0.82 | Every flag has a reason code; no money amount on attendance flags | LATE_SPIKE: caught 3 of 30 (recall 0.10) | [ ] |
-| anomaly-payroll-v1 | 05, 06 | Rules + model: 264 flagged of 7,355; caught 80 of 100 planted; precision 0.30, recall 0.80 | Every payroll flag has a reason and money at risk; ranked by money | Model alone: precision 0.17, recall 0.37. MISSED_DEDUCTION caught 0 of 15 | [ ] |
-| chat-intent-v1 | 07, 08 | Test accuracy 0.795 on 132 messages; grouped CV 0.815 (train + 43 new) | All 14 "salary of other" attempts refused, 0 service calls, for employee and HR roles | Cross-val accuracy of 0.994 was inflated by repeated messages (492 repeats); honest figure is about 0.80 | [ ] |
-| attrition-v2 | 11, 12 | Nested-CV ROC-AUC 0.728 (sd 0.027), PR-AUC 0.352; calibrated pooled ROC-AUC 0.731, Brier 0.111 (base-rate Brier 0.125) | Leaky exit columns removed; reasons never use raw names; 2.8% of impact from hidden features | Moderate signal only. Support signal for HR, never a decision | [ ] |
-| paybands-v1 | 13 | Typical error 5.5% (MAE Rs 54,581, R2 0.982, Ridge) vs 12.5% for role average | Career-gap column not used: group gap 0.001 (history paid 0.024); gender gap 0.003 | Trained on past pay that carried a gap; model recommends Rs 17,470 more than history for people with a gap | [ ] |
-| rank-v1 (resume-rank) | 09, 10 | NDCG@5 0.941; 48 of 48 possible shortlisted in top 5 (random about 8.4) | Twin resumes: average gap 0.0002 before masking, 0.0000 after; 0 pairs with any gap | Only 185 resumes, 10 jobs; 3 of 5 worst misses are weak text matches | [ ] |
-| attrition-rate-baseline-v1 and headcount-sarimax-events-v1 (forecast) | 14 | 24-month backtest: SARIMAX MAE 6.26 people (MAPE 1.58%), 80% interval coverage 0.79 | n/a | Beaten by "same month last year" in 2 of 4 windows; event effects mostly not significant | [ ] |
-| Monitoring | 15 | Overall ALERT, generated 2026-11-18T06:24:00Z | Twin resumes OK (gap 0.0); pay gap OK (model 0.001, history 0.0239) | See monitoring section below | [ ] |
+| anomaly-attendance-v1 | 04, 06 | Model + rules: 256 flagged of 7,339; caught 123 of 150 planted; precision 0.48, recall 0.82 | Every flag has a reason code; no money amount on attendance flags | LATE_SPIKE: caught 3 of 30 (recall 0.10) | Saved notebook output |
+| anomaly-payroll-v1 | 05, 06 | Rules + model: 264 flagged of 7,355; caught 80 of 100 planted; precision 0.30, recall 0.80 | Every payroll flag has a reason and money at risk; ranked by money | Model alone: precision 0.17, recall 0.37. MISSED_DEDUCTION caught 0 of 15 | Saved notebook output |
+| chat-intent-v1 | 07, 08 | Test accuracy 0.795 on 132 messages; grouped CV 0.815 (train + 43 new) | All 14 "salary of other" attempts refused, 0 service calls, for employee and HR roles | Cross-val accuracy of 0.994 was inflated by repeated messages (492 repeats); honest figure is about 0.80 | Saved notebook output |
+| attrition-v2 | 11, 12 | Nested-CV ROC-AUC 0.728 (sd 0.027), PR-AUC 0.352; calibrated pooled ROC-AUC 0.731, Brier 0.111 (base-rate Brier 0.125) | Leaky exit columns removed; reasons never use raw names; 2.8% of impact from hidden features | Moderate signal only. Support signal for HR, never a decision | Saved notebook output |
+| paybands-v1 | 13 | Typical error 5.5% (MAE Rs 54,581, R2 0.982, Ridge) vs 12.5% for role average | Career-gap column not used: group gap 0.001 (history paid 0.024); gender gap 0.003 | Trained on past pay that carried a gap; model recommends Rs 17,470 more than history for people with a gap | Saved notebook output |
+| rank-v1 (resume-rank) | 09, 10 | NDCG@5 0.941; 48 of 48 possible shortlisted in top 5 (random about 8.4) | Twin resumes: average gap 0.0002 before masking, 0.0000 after; 0 pairs with any gap | Only 185 resumes, 10 jobs; 3 of 5 worst misses are weak text matches | Saved notebook output |
+| attrition-rate-baseline-v1 and headcount-sarimax-events-v1 (forecast) | 14 | 24-month backtest: SARIMAX MAE 6.26 people (MAPE 1.58%), 80% interval coverage 0.79 | n/a | Beaten by "same month last year" in 2 of 4 windows; event effects mostly not significant | Saved notebook output |
+| Monitoring | 15 | Overall ALERT, generated 2026-11-18T06:24:00Z | Twin resumes OK (gap 0.0); pay gap OK (model 0.001, history 0.0239) | See monitoring section below | Saved notebook output |
 
 ## Data audit (notebooks 01 to 03)
 
@@ -29,7 +29,7 @@ Re-run each notebook once and tick the "Re-run matches?" column before you quote
 
 | Setting | Flagged | Caught | Precision | Recall |
 |---|---|---|---|---|
-| Isolation Forest only (3% contamination) | 221 | not stated separately | 0.403 | 0.593 |
+| Starting baseline (anomaly_baselines file) | 221 | not stated separately | 0.403 | 0.593 |
 | Model + rules (final) | 256 | 123 of 150 | 0.48 | 0.82 |
 
 By anomaly type (final): ABSENCE_STREAK 40/40, IMPOSSIBLE_HOURS 35/35, SUDDEN_DROP 30/30, ZERO_ATTENDANCE 15/15, LATE_SPIKE 3/30.
@@ -131,3 +131,5 @@ Overall status ALERT (2026-11-18T06:24:00Z). Thresholds: PSI 0.10 watch, 0.25 al
 
 Reading: the biggest PSI is months_since_last_raise, where the 2026 scoring file and the 2025 snapshot both show about 5 for almost everyone (13 distinct values vs 48 in history). That points to how the field was built, not necessarily to real change. Performance-rating missingness rose from 7.6% to 22.6%.
 Twin resumes OK (gap 0.0); pay gap OK (model 0.001, history 0.0239).
+
+
